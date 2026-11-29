@@ -91,3 +91,35 @@ Pair each episode video from [reels-batch2-mascot.md](reels-batch2-mascot.md) wi
 
 - **Q: "ไปเกาหลีใช้ eSIM จองคิวร้านอาหารได้ไหม ต้องใช้เบอร์ 010 ไหม?"**
   > eSIM ท่องเที่ยวส่วนใหญ่ (Airalo / Nomad / Ubigi / Holafly) จะเป็นเน็ตล้วน ไม่มีเบอร์ 010 ครับ ถ้าร้านดังในโซลหรือปูซานสามารถใช้แอป **CatchTable Global** สมัครด้วยอีเมลแทนเบอร์เกาหลีได้หลายร้านเลย แต่ถ้าต้องโทรหรือรับ SMS เกาหลีจริง ๆ แนะนำซื้อซิม/eSIM แบบมีเบอร์หน้าเคาน์เตอร์สนามบินอินชอนแทนครับ ส่วนเรื่องเน็ตแนะนำเลือกค่ายที่จับ SK Telecom 5G เพราะต้องเปิด Naver Map นำทางตลอดวัน ดูตารางเทียบ 5 ค่ายได้ที่นี่ครับ: https://esim.whytobe.com/blog/esim-korea/
+
+---
+
+## 4. Queued 4:5 Carousel Packs (Pre-Staged 2026-11-29 for 2026-11-30 Evening & 2026-12-01)
+
+> **Format & Safe Zone Verified (`1080×1350`, `4:5`):** All critical text, cards, coupons, and URLs sit strictly inside `y = 60..1160`, `x = 56..1024` (bottom 190px clean, zero fake buttons). Captions lead with practical travel-helper value (keeping pricing/codes native to slide 4 + pinned comment to avoid spam suppression).
+
+### Pack H — ขับรถเที่ยวญี่ปุ่น อย่าปักหมุดแค่ชื่อที่เที่ยว (Style B Boarding Pass · Queue: 2026-11-30 Evening)
+- **Assets:** `assets/carousels/angle-h-japan-driving-maps/slide-01.png` .. `slide-04.png`
+- **Render Script:** `scripts/render-angle-h-japan-driving-maps.mjs`
+- **TikTok / Facebook Caption Draft (Travel-Helper First):**
+  > ใครมีแพลนขับรถเที่ยวญี่ปุ่น เซฟโพสต์นี้ไว้ก่อนรับรถเช่าเลยครับ 🚗🇯🇵
+  > หลายทริปหลงเข้าซอยคนเดินเพราะปักหมุดแค่ชื่อวัดหรือชื่อที่เที่ยว แถมหลายคนเข้าใจผิดว่าโหลด Offline Maps แล้วจะเช็กรถติดได้
+  > ปัดดู 3 สิ่งที่ควรเซฟก่อนขับ (หมุดลานจอด + เบอร์โทร/MAPCODE + ข้อจำกัดแผนที่ออฟไลน์) และทริคเลือกเน็ตไว้ดูจราจรสดเวลาขับออกนอกเมืองครับ
+  > #ขับรถเที่ยวญี่ปุ่น #เที่ยวญี่ปุ่น #ทริคเที่ยวญี่ปุ่น #eSIMญี่ปุ่น #ซิมไปไหน
+- **Pinned Comment CTA — TikTok:**
+  > ดูตารางเทียบแพ็กและเครือข่าย eSIM ญี่ปุ่น (SoftBank / KDDI / Docomo) พร้อมโค้ดลด Airalo 15% (`NEWTOAIRALO15`) และตัวเลือกจ่าย PromptPay ของ Vacay (`THAF-TIWE`) ได้ที่นี่ครับ 👉 https://esim.whytobe.com/blog/esim-japan/?utm_source=tiktok&utm_medium=comment&utm_campaign=angle-h-japan-driving-maps (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาล่าสุดหน้าแพ็กก่อนจ่ายครับ)
+- **Pinned Comment CTA — Facebook:**
+  > รวมตารางเทียบ eSIM ญี่ปุ่น 5 ค่าย + เครือข่ายที่ใช้ขับรถนอกเมือง (Airalo โค้ดลูกค้าใหม่ลด 15% `NEWTOAIRALO15` · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`): 👉 https://esim.whytobe.com/blog/esim-japan/?utm_source=facebook&utm_medium=comment&utm_campaign=angle-h-japan-driving-maps (หมายเหตุ: บทความมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาหน้าแพ็กก่อนจ่ายครับ)
+
+### Pack I — ไปสิงคโปร์ตาม BTS เดือน ธ.ค.? เซฟวันงาน + จุดชมฟรี + ทริคเน็ตก่อนบิน (Style A Editorial · Queue: 2026-12-01)
+- **Assets:** `assets/carousels/angle-i-singapore-bts-dec/slide-01.png` .. `slide-04.png`
+- **Render Script:** `scripts/render-angle-i-singapore-bts-dec.mjs`
+- **TikTok / Facebook Caption Draft (Travel-Helper First):**
+  > ใครบินสิงคโปร์เดือน ธ.ค. นี้ตามงาน BTS THE CITY เซฟ 4 ใบนี้ไว้ก่อนขึ้นเครื่องได้เลยครับ 💜🇸🇬
+  > สรุปครบจากประกาศทางการ: งานจัดทั่วเมือง 1–31 ธ.ค. ส่วนโชว์ไฟที่ Gardens by the Bay มีวันที่ 12–22 ธ.ค. เวลา 21:35 น. (เวลาสิงคโปร์) แยกให้ชัดว่าโซน World of Plants เข้าชมฟรี ส่วน Supertree Grove ต้องมีบัตร Christmas Wonderland
+  > พร้อมแผนใช้ Free Wi-Fi สนามบินชางงีต่อด้วยทริคเน็ตตอนย้ายจุดนัดเพื่อนทั่วเมืองครับ
+  > #BTSTHECITYSingapore #เที่ยวสิงคโปร์ #สิงคโปร์2026 #eSIMสิงคโปร์ #ซิมไปไหน
+- **Pinned Comment CTA — TikTok:**
+  > เทียบแพ็ก eSIM สิงคโปร์ 5 ค่าย (คลื่น Singtel 5G / M1 · Airalo โค้ดลูกค้าใหม่ลด 15% `NEWTOAIRALO15` · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`) พร้อมวิธีตั้งค่ารับ OTP บัตร SimplyGo ได้ที่นี่ครับ 👉 https://esim.whytobe.com/blog/esim-singapore/?utm_source=tiktok&utm_medium=comment&utm_campaign=angle-i-singapore-bts-dec (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาล่าสุดหน้าแพ็กก่อนจ่ายครับ)
+- **Pinned Comment CTA — Facebook:**
+  > ตารางเทียบ eSIM สิงคโปร์ 5 ค่ายสำหรับเดินย้ายหลายจุดทั่วเมือง + วิธีเปิดซิมไทยรับ OTP บัตร SimplyGo ไม่ให้โดนโรมมิ่ง (Airalo โค้ดลด 15% `NEWTOAIRALO15` · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`): 👉 https://esim.whytobe.com/blog/esim-singapore/?utm_source=facebook&utm_medium=comment&utm_campaign=angle-i-singapore-bts-dec (หมายเหตุ: บทความมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาหน้าแพ็กก่อนจ่ายครับ)
