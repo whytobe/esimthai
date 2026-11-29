@@ -123,3 +123,17 @@ Pair each episode video from [reels-batch2-mascot.md](reels-batch2-mascot.md) wi
   > เทียบแพ็ก eSIM สิงคโปร์ 5 ค่าย (คลื่น Singtel 5G / M1 · Airalo โค้ดลูกค้าใหม่ลด 15% `NEWTOAIRALO15` · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`) พร้อมวิธีตั้งค่ารับ OTP บัตร SimplyGo ได้ที่นี่ครับ 👉 https://esim.whytobe.com/blog/esim-singapore/?utm_source=tiktok&utm_medium=comment&utm_campaign=angle-i-singapore-bts-dec (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาล่าสุดหน้าแพ็กก่อนจ่ายครับ)
 - **Pinned Comment CTA — Facebook:**
   > ตารางเทียบ eSIM สิงคโปร์ 5 ค่ายสำหรับเดินย้ายหลายจุดทั่วเมือง + วิธีเปิดซิมไทยรับ OTP บัตร SimplyGo ไม่ให้โดนโรมมิ่ง (Airalo โค้ดลด 15% `NEWTOAIRALO15` · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`): 👉 https://esim.whytobe.com/blog/esim-singapore/?utm_source=facebook&utm_medium=comment&utm_campaign=angle-i-singapore-bts-dec (หมายเหตุ: บทความมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาหน้าแพ็กก่อนจ่ายครับ)
+
+### Pack J — บินไต้หวัน ธ.ค. เช็กสิทธิ์ซิมฟรี 6 GB ก่อนจ่าย! (Style B Boarding Pass · Queue: 2026-11-30 Morning — Timely before EVA 30 Nov deadline)
+- **Assets:** `assets/carousels/angle-j-taiwan-free-sim-dec/slide-01.png` .. `slide-04.png`
+- **Render Script:** `scripts/render-angle-j-taiwan-free-sim-dec.mjs`
+- **Official Source Verified (29 Nov 2026):** `https://www.taiwantourism.org/th/tourism-informations/tourism-information/true-go-taiwan-2026-free-sim-airline-promotion/` (quota limited — travelers must check remaining quota before submitting; 7 working days lead time; EVA Air fare promo booking deadline 30 Nov)
+- **TikTok / Facebook Caption Draft (Travel-Helper First):**
+  > ใครมีแพลนบินไต้หวันเดือน ธ.ค. นี้ หยุดเช็กสิทธิ์ซิมฟรี 6 GB / 10 วันก่อนกดซื้อซิมเลยครับ ✈️🇹🇼
+  > แคมเปญ TRUE Go Taiwan 2026 ของ สนง.การท่องเที่ยวไต้หวันฯ ให้เลือกได้ทั้ง eSIM หรือซิมจริง สำหรับผู้ที่ซื้อตั๋วสายการบินที่ร่วมรายการ (China Airlines / EVA Air / STARLUX / Thai AirAsia) ตั้งแต่ 1 ต.ค. และถึงไต้หวันภายใน 31 ธ.ค. (เส้นตายจองโปรตั๋ว EVA 30 พ.ย.)
+  > ⚠️ ย้ำจุดพลาด: ต้องส่งเอกสารล่วงหน้าอย่างน้อย 7 วันทำการ (ขอหน้าสนามบินไม่ได้) และสิทธิ์มีจำนวนจำกัดควรเช็กสิทธิ์คงเหลือก่อนยื่น ส่วนใครบินกระชั้นชิดหรือไม่เข้าเงื่อนไข ปัดดูตารางเทียบ eSIM ไต้หวัน + เช็กลิสต์ eKYC/รับ OTP ในสไลด์ 3–4 ได้เลยครับ
+  > #เที่ยวไต้หวัน #ไต้หวัน2026 #ซิมฟรีไต้หวัน #eSIMไต้หวัน #ซิมไปไหน
+- **Pinned Comment CTA — TikTok:**
+  > ถ้าไม่เข้าเงื่อนไขหรือยื่นไม่ทัน 7 วันทำการ ดูตารางเทียบ eSIM ไต้หวัน 5 ค่าย (Airalo 5GB/7 วัน ~฿374 ลูกค้าใหม่ใส่โค้ด `NEWTOAIRALO15` ลด 15% เหลือ ~฿318 · Vacay จ่าย PromptPay โค้ด `THAF-TIWE` · ซิมค่ายไทย ฿399) + วิธีเช็ก eKYC และรับ OTP ได้ที่นี่ครับ 👉 https://esim.whytobe.com/blog/esim-taiwan/?utm_source=tiktok&utm_medium=organic&utm_campaign=angle-j-taiwan-free-sim-dec (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาและสิทธิ์ซิมฟรีล่าสุดก่อนตัดสินใจครับ)
+- **Pinned Comment CTA — Facebook:**
+  > รวมตารางเทียบ eSIM ไต้หวัน 5 ค่าย สำหรับคนที่ยื่นซิมฟรีไม่ทัน 7 วันทำการหรือไม่เข้าเงื่อนไข (Airalo โค้ดลด 15% `NEWTOAIRALO15` · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`) พร้อมเช็กลิสต์ `*#06#`, `eKYC` และตั้งรับ OTP ไม่ให้โดนค่าโรมมิ่ง 👉 https://esim.whytobe.com/blog/esim-taiwan/?utm_source=facebook&utm_medium=organic&utm_campaign=angle-j-taiwan-free-sim-dec (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาและสิทธิ์ซิมฟรีล่าสุดก่อนตัดสินใจครับ)
