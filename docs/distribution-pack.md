@@ -137,3 +137,36 @@ Pair each episode video from [reels-batch2-mascot.md](reels-batch2-mascot.md) wi
   > ถ้าไม่เข้าเงื่อนไขหรือยื่นไม่ทัน 7 วันทำการ ดูตารางเทียบ eSIM ไต้หวัน 5 ค่าย (Airalo 5GB/7 วัน ~฿374 ลูกค้าใหม่ใส่โค้ด `NEWTOAIRALO15` ลด 15% เหลือ ~฿318 · Vacay จ่าย PromptPay โค้ด `THAF-TIWE` · ซิมค่ายไทย ฿399) + วิธีเช็ก eKYC และรับ OTP ได้ที่นี่ครับ 👉 https://esim.whytobe.com/blog/esim-taiwan/?utm_source=tiktok&utm_medium=organic&utm_campaign=angle-j-taiwan-free-sim-dec (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาและสิทธิ์ซิมฟรีล่าสุดก่อนตัดสินใจครับ)
 - **Pinned Comment CTA — Facebook:**
   > รวมตารางเทียบ eSIM ไต้หวัน 5 ค่าย สำหรับคนที่ยื่นซิมฟรีไม่ทัน 7 วันทำการหรือไม่เข้าเงื่อนไข (Airalo โค้ดลด 15% `NEWTOAIRALO15` · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`) พร้อมเช็กลิสต์ `*#06#`, `eKYC` และตั้งรับ OTP ไม่ให้โดนค่าโรมมิ่ง 👉 https://esim.whytobe.com/blog/esim-taiwan/?utm_source=facebook&utm_medium=organic&utm_campaign=angle-j-taiwan-free-sim-dec (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาและสิทธิ์ซิมฟรีล่าสุดก่อนตัดสินใจครับ)
+
+### Pack K — สั่งอาหารที่จีน ต้องซื้อซิมที่มีเบอร์จีน (+86) ไหม? (Style B Boarding Pass · Queue: 2026-12-02)
+- **Assets:** `assets/carousels/angle-k-china-food-number/slide-01.png` .. `slide-04.png` (`4:5` `1080×1350`, Safe Zone `y=62..1152`, `x=60..1020`, `LINE Seed Sans TH` + `IBM Plex Mono`)
+- **Render Script:** `scripts/render-angle-k-china-food-number.mjs`
+- **Verified Sources (29 Nov 2026):** Shanghai Gov official payment & delivery guides (`docs/idea-backlog.md`) + `src/content/blog/esim-china.md` (Airalo prices checked 24 Nov 2026)
+- **TikTok / Facebook Caption Draft (Travel-Helper First):**
+  > ใครกำลังจะไปเที่ยวจีนแล้วลังเลว่า “ต้องซื้อซิมที่มีเบอร์จีน (+86) ไหม?” เซฟ 4 ใบนี้ไว้แยกก่อนจ่ายเงินเลยครับ 🇨🇳🍜
+  > หลายคนสับสนระหว่างการสแกนจ่ายหน้าร้านกับการสั่งเดลิเวอรีในแอป:
+  > ✅ ถ้าเน้นกินที่ร้าน สแกนจ่ายด้วย Alipay + เปิดแผนที่ + เล่น LINE — คู่มือทางการเมืองเซี่ยงไฮ้ระบุว่าสมัคร Alipay ด้วยเบอร์ต่างประเทศ (เบอร์ไทย) ได้ ใช้ eSIM เน็ตล้วนได้เลย ไม่ต้องจ่ายแพงเพิ่มหาเบอร์จีน
+  > ⚠️ แต่ถ้าต้องสั่งเดลิเวอรีใน Meituan หรือรับรหัสยืนยัน/ให้ไรเดอร์โทรหา (คู่มือทางการยังไม่ยืนยันว่าเบอร์ไทยผ่านได้ทุกขั้น) ให้หาร้านที่ยืนยันว่าซิมมีเบอร์ +86 โทรและรับ SMS ได้จริงครับ
+  > ปัดดูเช็กลิสต์ 3 จุดกันพลาดหน้างาน (ติดตั้งจากไทย + ระวัง Wi-Fi โรงแรม + ตั้งรับ OTP) และตารางเทียบแพ็กเน็ตจีนจริงในใบ 3–4 ได้เลยครับ
+  > #เที่ยวจีน #เที่ยวจีน2026 #ซิมจีน #eSIMจีน #ซิมไปไหน
+- **Pinned Comment CTA — TikTok:**
+  > ดูตารางเทียบ eSIM จีนเล่น LINE / Google ได้ไม่ต้องต่อ VPN (Airalo Chinacom 5GB/7 วัน ฿507 ลูกค้าใหม่ใส่โค้ด `NEWTOAIRALO15` ลด 15% เหลือ ~฿431 · Vacay จ่าย PromptPay โค้ด `THAF-TIWE` · ซิมค่ายไทย ฿399) ได้ที่นี่ครับ 👉 https://esim.whytobe.com/blog/esim-china/?utm_source=tiktok&utm_medium=comment&utm_campaign=angle-k-china-food-number (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาล่าสุดหน้าแพ็กก่อนซื้อครับ)
+- **Pinned Comment CTA — Facebook:**
+  > รวมตารางเทียบ eSIM จีนสำหรับสายเน้นเน็ตล้วน (Airalo Chinacom 5GB/7 วัน โค้ดลูกค้าใหม่ลด 15% `NEWTOAIRALO15` เหลือ ~฿431 · Vacay จ่าย PromptPay โค้ด `THAF-TIWE` · ซิมค่ายไทย ฿399) พร้อมวิธีติดตั้งจากไทยและเลี่ยงกับดัก Wi-Fi โรงแรม 👉 https://esim.whytobe.com/blog/esim-china/?utm_source=facebook&utm_medium=comment&utm_campaign=angle-k-china-food-number (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาล่าสุดหน้าแพ็กก่อนซื้อครับ)
+
+### Pack L — ไปสกีนอกโซลวันเดียว? เซฟสถานีและจุดขึ้นรถกลับก่อนออก (Style A Editorial Full-Bleed · Queue: 2026-12-02)
+- **Assets:** `assets/carousels/angle-l-korea-ski-daytrip/slide-01.png` .. `slide-04.png` (`4:5` `1080×1350`, Safe Zone `y=62..1086`, `x=60..1020`, `LINE Seed Sans TH` + `IBM Plex Mono`)
+- **Render Script:** `scripts/render-angle-l-korea-ski-daytrip.mjs`
+- **Verified Sources (29 Nov 2026):** VISITKOREA Ski Season 2026/27 guide (`docs/idea-backlog.md`) + `src/content/blog/esim-korea.md` (Airalo prices checked 24 Nov 2026)
+- **TikTok / Facebook Caption Draft (Travel-Helper First):**
+  > ใครมีแพลนไปสกีแบบไปเช้า-เย็นกลับนอกโซลฤดูหนาวนี้ เซฟโพสต์นี้ไว้ก่อนขึ้นรถไฟเลยครับ ⛷️🇰🇷
+  > ตัวอย่างเส้นทางจาก VISITKOREA (2026/27) อย่าง Elysian Gangchon นั่งรถไฟจากโซลลงสถานี Baegyangni (`백양리역`) แล้วต่อรถรับส่งฟรีเข้าลานสกีได้ในวันเดียว — แต่จุดพลาดยอดฮิตคือขากลับ!
+  > 1) เช็กวันเปิดลานสกีและตารางรถรับส่งเที่ยวกลับจริงก่อนออกเดินทาง (เปลี่ยนได้ตามสภาพอากาศ)
+  > 2) แคปชื่อสถานีภาษาเกาหลี + ป้ายจุดจอดรถกลับเก็บไว้แบบออฟไลน์ เผื่อจุดอับสัญญาณหรือแบตลดไวในอากาศติดลบ
+  > 3) ใช้ Naver Map / KakaoMap ดูรอบรถสด + ลง CatchTable Global ไว้จองร้านมื้อเย็นหลังกลับโซล (ไม่ต้องใช้เบอร์ 010)
+  > ปัดดูรายละเอียดครบทั้ง 4 ใบและตัวเลือก eSIM คลื่น SK Telecom 5G ในใบสุดท้ายครับ
+  > #เที่ยวเกาหลี #สกีเกาหลี #เที่ยวโซล #eSIMเกาหลี #ซิมไปไหน
+- **Pinned Comment CTA — TikTok:**
+  > ดูตารางเทียบ eSIM เกาหลี 5 ค่าย คลื่น SK Telecom 5G ใช้คู่ Naver Map & CatchTable Global ลื่นทั้งในโซลและนอกเมือง (Airalo 짱 Jjang 5GB/7 วัน ฿350 ลูกค้าใหม่ใส่โค้ด `NEWTOAIRALO15` ลด 15% เหลือ ~฿298 · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`) ได้ที่นี่ครับ 👉 https://esim.whytobe.com/blog/esim-korea/?utm_source=tiktok&utm_medium=comment&utm_campaign=angle-l-korea-ski-daytrip (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาล่าสุดและวันเปิดลานสกีก่อนเดินทางครับ)
+- **Pinned Comment CTA — Facebook:**
+  > รวมตารางเทียบ eSIM เกาหลี 5 ค่าย (คลื่น SK Telecom 5G · Airalo 5GB/7 วัน โค้ดลูกค้าใหม่ลด 15% `NEWTOAIRALO15` เหลือ ~฿298 · Vacay จ่าย PromptPay โค้ด `THAF-TIWE`) พร้อมทริค Naver Map + CatchTable Global และตั้งรับ OTP ไม่โดนค่าโรมมิ่ง 👉 https://esim.whytobe.com/blog/esim-korea/?utm_source=facebook&utm_medium=comment&utm_campaign=angle-l-korea-ski-daytrip (หมายเหตุ: บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม เช็กราคาล่าสุดและวันเปิดลานสกีก่อนเดินทางครับ)
