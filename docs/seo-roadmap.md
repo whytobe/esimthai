@@ -1,6 +1,7 @@
-# SimPaiNai SEO & Content Growth Roadmap (`esim.whytobe.com`)
+# ซิมไปไหน (SimPaiNai) SEO & Content Growth Roadmap (`https://simpainai.isamare.app`)
 
 อัปเดตล่าสุด: **30 พ.ย. 2569 (2026-11-30)** · เจ้าของแผน: `simpainai-seo`
+โดเมนหลัก (Canonical): **`https://simpainai.isamare.app`** · ชื่อแบรนด์: **`ซิมไปไหน (SimPaiNai)`** *(เลิกใช้ `eSIMไทย`; `esim.whytobe.com` และ `esim.isamare.app` ชี้ 301 ถาวรมาที่ `simpainai.isamare.app` ผ่าน `functions/_middleware.js`; ห้ามแตะโดเมนราก `isamare.app`)*
 เป้าหมาย: สร้างทราฟฟิกออร์แกนิกภาษาไทยแบบ Commercial & Comparison Intent เพื่อเพิ่มคลิกและยอดขาย Affiliate (Airalo + Vacay + พาร์ตเนอร์สำรอง) อย่างยั่งยืน
 
 ---
@@ -96,5 +97,6 @@
 2. **มีตารางเปรียบเทียบที่สแกนอ่านง่าย** และพูดข้อดี-ข้อเสียตรงไปตรงมา (รวมถึงบอกว่าเคสไหนซิมไทย SIM2Fly / True GO หรือ Vacay PromptPay คุ้มกว่า)
 3. **มี `faqs:` ใน frontmatter อย่างน้อย 3 ข้อ** ที่ตรงกับคำถามจริงของคนไทย เพื่อให้ `BlogPost.astro` สร้าง `FAQPage` JSON-LD ได้สมบูรณ์
 4. **มี Internal Links อย่างน้อย 3–5 ลิงก์** เชื่อมกลับไปยังหน้าคลัสเตอร์ที่เกี่ยวข้อง (Hub + ประเทศข้างเคียง + คู่มือตั้งค่า/OTP)
-5. **ลิงก์ Affiliate ถูกต้องตาม `docs/affiliate-links.md`** (`airalo.pxf.io/...` พร้อมโค้ด `NEWTOAIRALO15` และ Vacay `?thref=PSXT8BB3` / `THAF-TIWE` ที่เรนเดอร์อัตโนมัติใน `QuickPick` & `TicketCta`) — **ห้ามเปิด คลิก หรือ curl `airalo.pxf.io`**
-6. **รัน `npm run build` ผ่าน 0 errors** และตรวจ `dist/sitemap.xml` + `FAQPage` JSON-LD ในไฟล์ HTML ที่ build แล้วก่อน push
+5. **โดเมนและแบรนด์ตรงกันทุกจุด** — ใช้โดเมนหลัก `https://simpainai.isamare.app` และชื่อแบรนด์ `ซิมไปไหน (SimPaiNai)` เท่านั้น (ไม่ใช้ `esim.whytobe.com` หรือ `eSIMไทย`, ห้ามแตะโดเมนราก `isamare.app`)
+6. **ลิงก์ Affiliate ถูกต้องตาม `docs/affiliate-links.md`** (`airalo.pxf.io/...` พร้อมโค้ด `NEWTOAIRALO15` และ Vacay `?thref=PSXT8BB3` / `THAF-TIWE` ที่เรนเดอร์อัตโนมัติใน `QuickPick` & `TicketCta`) — **ห้ามเปิด คลิก หรือ curl `airalo.pxf.io`**
+7. **รัน `npm run build` ผ่าน 0 errors** และตรวจ `dist/sitemap.xml` (โดเมน `https://simpainai.isamare.app`) + `FAQPage` JSON-LD ในไฟล์ HTML ที่ build แล้วก่อน push
