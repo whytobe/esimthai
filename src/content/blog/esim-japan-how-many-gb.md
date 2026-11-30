@@ -2,6 +2,7 @@
 title: 'ไปญี่ปุ่น 5–7 วัน ใช้เน็ต eSIM กี่ GB พอ? เทียบ 3GB vs 5GB vs 10GB vs Unlimited (2569)'
 description: 'คำนวณเน็ตไปญี่ปุ่น 5–7 วัน ใช้กี่ GB ถึงพอ เทียบ Airalo 3GB (฿280), 5GB (฿350 ลดเหลือ ~฿298), 10GB (฿595), Unlimited กับ Vacay PromptPay และ SIM2Fly/True GO พร้อมวิธีกันเน็ตหมดไว'
 date: 2026-11-28T10:00:00+07:00
+updatedDate: 2026-11-30
 tags:
   - 'eSIM ญี่ปุ่น'
   - 'ซิมญี่ปุ่น'
@@ -86,4 +87,4 @@ faqs:
 2. **เช็กวันซื้อและวันเริ่มนับ:** แนะนำซื้อล่วงหน้า **1–3 วันก่อนบิน** และเช็ก Activation Policy ในหน้าแพ็กก่อนสแกน (อ่านละเอียดใน [ซื้อ eSIM ล่วงหน้าได้กี่วัน? เช็กกติกานับวันใช้งานก่อนบิน](/blog/esim-when-to-buy-day-count/))
 3. **ตั้งค่าซิมไทยรับ OTP ไม่ให้โดนค่าโรมมิ่ง:** เปิดสายซิมไทยไว้รับ SMS แต่ปิด `Data Roaming` ของซิมไทย + ปิด `Allow Cellular Data Switching` (ดูวิธีตั้ง 2 ชั้นใน [ตั้งค่า eSIM คู่ซิมไทย รับ OTP ธนาคาร ไม่โดนค่าโรมมิ่ง](/blog/esim-dual-sim-otp/))
 
-**อ่านต่อสำหรับทริปญี่ปุ่น:** [eSIM ญี่ปุ่น 2569: ตารางเทียบราคา 9 แพ็กเกจ](/blog/esim-japan/) · [eSIM ญี่ปุ่น vs ซิมการ์ด vs SIM2Fly](/blog/esim-japan-vs-sim-card/) · [วิธีใช้ Airalo บน iPhone & Android ทีละขั้น](/blog/how-to-use-airalo/) · [ซื้อ eSIM ที่ไหนดี 2569 (เทียบ 5 เจ้าหลัก)](/blog/where-to-buy-esim/)
+**อ่านต่อสำหรับทริปญี่ปุ่น:** [Airalo vs Vacay vs SIM2Fly vs True GO (เทียบ 4 ค่ายดัง)](/blog/airalo-vs-vacay-vs-sim2fly/) · [eSIM ญี่ปุ่น 2569: ตารางเทียบราคา 9 แพ็กเกจ](/blog/esim-japan/) · [eSIM ญี่ปุ่น vs ซิมการ์ด vs SIM2Fly](/blog/esim-japan-vs-sim-card/) · [วิธีใช้ Airalo บน iPhone & Android ทีละขั้น](/blog/how-to-use-airalo/) · [ซื้อ eSIM ที่ไหนดี 2569 (เทียบ 5 เจ้าหลัก)](/blog/where-to-buy-esim/)

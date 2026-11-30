@@ -2,6 +2,7 @@
 title: 'ซื้อ eSIM ล่วงหน้าได้กี่วัน? เช็กกติกานับวันใช้งานก่อนบิน (Airalo vs Vacay vs ซิมไทย 2569)'
 description: 'บินเดือนหน้าซื้อ eSIM วันนี้ได้ไหม? แยกให้ชัดระหว่างอายุเก็บ QR กับวันเริ่มนับแพ็ก เทียบกติกา Airalo, Vacay (PromptPay), AIS SIM2Fly และ True GO Travel SIM พร้อมไทม์ไลน์ก่อนบินไม่ให้วันหล่น'
 date: 2026-11-28T10:30:00+07:00
+updatedDate: 2026-11-30
 tags:
   - 'วิธีติดตั้ง eSIM'
   - 'ตั้งค่า eSIM'
@@ -87,4 +88,4 @@ faqs:
    - เปิดสาย **`Travel eSIM`** + เปิด **`Data Roaming`** เฉพาะสายเที่ยว + เลือก `Cellular Data` เป็น `Travel eSIM`
    - ปิด **`Data Roaming` ของซิมไทย** + ปิด **`Allow Cellular Data Switching`** เพื่อให้ยังรับ SMS OTP ธนาคารได้ฟรีโดยไม่เสียค่าเน็ตโรมมิ่ง (อ่านขั้นตอนละเอียดใน [ตั้งค่า eSIM คู่ซิมไทย รับ OTP ธนาคาร ไม่โดนค่าโรมมิ่ง](/blog/esim-dual-sim-otp/))
 
-**อ่านต่อเพื่อเลือกแพ็กให้เหมาะกับทริป:** [ซื้อ eSIM ที่ไหนดี 2569 (เทียบ 5 เจ้าหลัก)](/blog/where-to-buy-esim/) · [ไปญี่ปุ่น 5–7 วัน ใช้เน็ต eSIM กี่ GB พอ?](/blog/esim-japan-how-many-gb/) · [eSIM ญี่ปุ่น 2569](/blog/esim-japan/) · [eSIM จีน (ไม่ต้อง VPN)](/blog/esim-china/) · [eSIM จีน ฮ่องกง มาเก๊า](/blog/esim-china-hong-kong-macau/) · [eSIM เกาหลี 2569](/blog/esim-korea/)
+**อ่านต่อเพื่อเลือกแพ็กให้เหมาะกับทริป:** [Airalo vs Vacay vs SIM2Fly vs True GO (เทียบ 4 ค่ายดัง)](/blog/airalo-vs-vacay-vs-sim2fly/) · [ซื้อ eSIM ที่ไหนดี 2569 (เทียบ 5 เจ้าหลัก)](/blog/where-to-buy-esim/) · [ไปญี่ปุ่น 5–7 วัน ใช้เน็ต eSIM กี่ GB พอ?](/blog/esim-japan-how-many-gb/) · [eSIM ญี่ปุ่น 2569](/blog/esim-japan/) · [eSIM จีน (ไม่ต้อง VPN)](/blog/esim-china/) · [eSIM จีน ฮ่องกง มาเก๊า](/blog/esim-china-hong-kong-macau/) · [eSIM เกาหลี 2569](/blog/esim-korea/)

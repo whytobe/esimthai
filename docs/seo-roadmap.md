@@ -1,17 +1,17 @@
 # SimPaiNai SEO & Content Growth Roadmap (`esim.whytobe.com`)
 
-อัปเดตล่าสุด: **28 พ.ย. 2569 (2026-11-28)** · เจ้าของแผน: `simpainai-seo`
+อัปเดตล่าสุด: **30 พ.ย. 2569 (2026-11-30)** · เจ้าของแผน: `simpainai-seo`
 เป้าหมาย: สร้างทราฟฟิกออร์แกนิกภาษาไทยแบบ Commercial & Comparison Intent เพื่อเพิ่มคลิกและยอดขาย Affiliate (Airalo + Vacay + พาร์ตเนอร์สำรอง) อย่างยั่งยืน
 
 ---
 
-## 1. ผลตรวจ SEO บทความเดิมทั้ง 12 หน้า (Audit 2026-11-27 → อัปเดต 2026-11-28)
+## 1. ผลตรวจ SEO บทความเดิมทั้ง 12 หน้า (Audit 2026-11-27 → อัปเดต 2026-11-30)
 
 ### สถานะ Technical SEO & Sitemap
-- **Sitemap (`src/pages/sitemap.xml.ts`):** ดึงบทความจาก `getCollection('blog')` อัตโนมัติทุกครั้งที่ build (เดิม 13 URLs → หลัง Wave 1 เป็น 15 URLs → หลัง **Wave 2 (28 พ.ย. 2569)** เป็น **17 URLs** อัตโนมัติ)
+- **Sitemap (`src/pages/sitemap.xml.ts`):** ดึงบทความจาก `getCollection('blog')` อัตโนมัติทุกครั้งที่ build (เดิม 13 URLs → หลัง Wave 1 เป็น 15 URLs → หลัง Wave 2 เป็น 17 URLs → หลัง **Wave 2B (30 พ.ย. 2569)** เป็น **18 URLs** อัตโนมัติ)
 - **Structured Data (`src/layouts/BlogPost.astro`):** สร้าง `Article` (พร้อม `dateModified` จาก `updatedDate`), `BreadcrumbList`, และ `FAQPage` JSON-LD + visible `<details>` FAQ accordion อัตโนมัติเมื่อบทความมีฟิลด์ `faqs:` ใน frontmatter
 - **Related Posts (`src/layouts/BlogPost.astro`):** `simpainai-web` จำกัดแสดงสูงสุด 6 บทความตามคะแนน tag overlap + recency แล้ว (`2857be4`)
-- **Meta Pixel & SubID Attribution (`src/layouts/Base.astro`):** คงสภาพ `subId1` (slug), `subId2` (`top`/`bottom`/`sticky`), และ `subId3` (UTM) ครบถ้วน + `OutboundAffiliateClick` ทั้ง Airalo และ Vacay
+- **Meta Pixel & SubID Attribution (`src/layouts/Base.astro`):** คงสภาพ `subId1` (slug), `subId2` (`top`/`bottom`/`sticky`), และ `subId3` (UTM) ครบถ้วน + `OutboundAffiliateClick` ทั้ง Airalo และ Vacay (รวมถึงโปรลด 2 ต่อ Vacay `12DECAFF` + `THAF-TIWE` ช่วง 1–31 ธ.ค. 2569 ใน `QuickPick` / `TicketCta`)
 
 ### ช่องโหว่ที่พบใน 12 บทความเดิม (และแผนแก้ใน Wave 1)
 
@@ -33,7 +33,7 @@
 ### ข้อเสนอ Technical SEO สำหรับประสานงาน `simpainai-web`
 1. **Related Posts Cap (`BlogPost.astro`):** ✅ **เสร็จแล้ว (`2857be4`)** — จำกัดแสดงสูงสุด 6 บทความที่แท็กตรงกันและล่าสุด
 2. **Schema `dateModified`:** ✅ **เสร็จแล้ว (`2857be4`)** — เพิ่ม `updatedDate` ใน `src/content.config.ts`, `Article` JSON-LD และ `sitemap.xml` `<lastmod>`
-3. **Vacay Destination Deep Links (`src/lib/affiliate.ts`):** แมปประเทศหลักและ `esim-china-hong-kong-macau` แล้ว · ขอเพิ่ม `'esim-japan-how-many-gb': 'e-sim/asia/japan'` ในรอบ deploy Wave 2
+3. **Vacay Destination Deep Links (`src/lib/affiliate.ts`):** ✅ **เสร็จแล้ว** — แมปประเทศหลัก, `esim-china-hong-kong-macau`, และ `esim-japan-how-many-gb` ครบแล้ว (หน้าเปรียบเทียบกลางอย่าง `airalo-vs-vacay-vs-sim2fly` ใช้หน้าหลัก Vacay `?thref=PSXT8BB3` เหมาะสมแล้ว)
 
 ---
 
@@ -79,7 +79,7 @@
 | **1** | `esim-china-hong-kong-macau` | eSIM จีน ฮ่องกง มาเก๊า 2569: ใช้ใบเดียวข้ามเซินเจิ้น-กวางโจว ไม่ต้อง VPN | `eSIM จีน ฮ่องกง มาเก๊า`, `ซิมจีน ฮ่องกง`, `eSIM เซินเจิ้น ฮ่องกง`, `ซิมกวางโจว ฮ่องกง` | Commercial / Multi-country comparison | เชื่อม `esim-china`, `esim-hong-kong`, `esim-asia`, `esim-dual-sim-otp` | **P0 — Wave 1 (เผยแพร่ 27 พ.ย. 2569)** · รองรับดีมานด์ Klook HK+CN 29.7%, Pantip `44292624`, และแอด Meta จีน |
 | **2** | `esim-dual-sim-otp` | ตั้งค่า eSIM คู่ซิมไทย รับ OTP ธนาคาร ไม่โดนค่าโรมมิ่ง (iPhone & Android 2569) | `ใช้ eSIM รับ OTP ธนาคาร`, `ตั้งค่า eSIM ไม่ให้เสียค่าโรมมิ่ง`, `เปิด Wi-Fi Calling รับ OTP ต่างประเทศ`, `eSIM คู่ซิมไทย` | Pre-purchase anxiety / Setup | เชื่อมจากทุกหน้าประเทศ + `how-to-use-airalo`, `what-is-esim`, `where-to-buy-esim` | **P0 — Wave 1 (เผยแพร่ 27 พ.ย. 2569)** · รองรับ Angle E TikTok (28 พ.ย.) + Pantip `44286745` / `44121932` |
 | **3** | `esim-japan-how-many-gb` | ไปญี่ปุ่น 5–7 วัน ใช้เน็ต eSIM กี่ GB พอ? เทียบ 3GB vs 5GB vs 10GB vs Unlimited | `ไปญี่ปุ่น 7 วัน ใช้เน็ตกี่ GB`, `eSIM ญี่ปุ่น กี่ GB พอ`, `ซิมญี่ปุ่น 5 วัน กี่ GB` | Commercial sizing | เชื่อม `esim-japan`, `esim-japan-vs-sim-card`, `esim-when-to-buy-day-count`, `where-to-buy-esim` | **P0 — Wave 2 (เผยแพร่ 28 พ.ย. 2569)** · ตลาดใหญ่สุดของคนไทย (Klook 37.5%, JNTO ต.ค. 133,400 คน) + รองรับแอดญี่ปุ่น Tranche 1 |
-| **4** | `airalo-vs-vacay-vs-sim2fly` | Airalo vs Vacay vs SIM2Fly vs True GO 2569: เทียบ 4 ค่ายดัง จ่าย PromptPay / บัตรเครดิต อันไหนคุ้ม | `Airalo vs SIM2Fly`, `Vacay eSIM รีวิว`, `eSIM จ่าย PromptPay`, `Airalo vs True GO` | Brand comparison (BoFu) | เชื่อม `where-to-buy-esim`, `esim-japan-vs-sim-card`, ทุกหน้าประเทศ | **P0 — Wave 2B (ถัดไป)** · จับคีย์เวิร์ดเปรียบเทียบตรง + รองรับคนไทยที่ไม่มีบัตรเครดิต (PromptPay → Vacay) |
+| **4** | `airalo-vs-vacay-vs-sim2fly` | Airalo vs Vacay vs SIM2Fly vs True GO 2569: เทียบ 4 ค่ายดัง จ่าย PromptPay / บัตรเครดิต อันไหนคุ้ม | `Airalo vs SIM2Fly`, `Vacay eSIM รีวิว`, `eSIM จ่าย PromptPay`, `Airalo vs True GO` | Brand comparison (BoFu) | เชื่อม `where-to-buy-esim`, `esim-japan-vs-sim-card`, `esim-japan-how-many-gb`, `esim-when-to-buy-day-count`, `esim-china-hong-kong-macau`, `esim-china` | **P0 — Wave 2B (เผยแพร่ 30 พ.ย. 2569)** · จับคีย์เวิร์ดเปรียบเทียบตรง + รองรับคนไทยที่ไม่มีบัตรเครดิต (PromptPay → Vacay + โปร ธ.ค. 69 `12DECAFF`+`THAF-TIWE`) |
 | **5** | `esim-when-to-buy-day-count` | ซื้อ eSIM ล่วงหน้าได้กี่วัน? เช็กกติกานับวันใช้งานก่อนบิน (Airalo vs Vacay vs ซิมไทย) | `ซื้อ eSIM ล่วงหน้าได้กี่วัน`, `eSIM นับวันยังไง`, `ติดตั้ง eSIM ก่อนบินวันเดินไหม` | Pre-purchase rule check | เชื่อม `how-to-use-airalo`, `what-is-esim`, `esim-dual-sim-otp`, `where-to-buy-esim`, `esim-japan-how-many-gb` | **P1 — Wave 2 (เผยแพร่ 28 พ.ย. 2569)** · รองรับคารูเซล `angle-g-when-to-buy-esim` คิว 1 ธ.ค. 2569 และคำถามซ้ำบน TikTok |
 | **6** | `esim-europe` | eSIM ยุโรป 2569: เที่ยวหลายประเทศเชงเก้น (อิตาลี สวิส ฝรั่งเศส เยอรมัน) แพ็กไหนคุ้มสุด | `eSIM ยุโรป`, `ซิมยุโรป หลายประเทศ`, `Airalo Eurolink รีวิว` | Commercial (High-AOV) | เชื่อม `where-to-buy-esim`, `esim-uk`, `esim-dual-sim-otp` | **P1 — Wave 3** · ทริป 10–15 วัน ยอดสั่งซื้อต่อออเดอร์สูง *(ต้องสร้าง Airalo Europe Impact deep link เพิ่มใน `docs/affiliate-links.md`)* |
 | **7** | `esim-australia` | eSIM ออสเตรเลีย 2569: ซิดนีย์ เมลเบิร์น เปรียบเทียบราคา Airalo / Vacay / SIM2Fly | `eSIM ออสเตรเลีย`, `ซิมออสเตรเลีย 2569`, `eSIM ซิดนีย์ เมลเบิร์น` | Commercial (High-AOV) | เชื่อม `where-to-buy-esim`, `esim-asia`, `esim-dual-sim-otp` | **P1 — Wave 3** · กลุ่มเที่ยว + นักเรียนไทยสูง *(ต้องสร้าง Airalo Australia Impact deep link เพิ่ม)* |
