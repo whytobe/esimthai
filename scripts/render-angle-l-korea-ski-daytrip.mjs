@@ -602,6 +602,40 @@ ${FONTS_HEAD}
     line-height: 1.5;
   }
   .cc-desc b { color: #0e2a3a; font-weight: 700; }
+  .naver-bar {
+    margin-top: 12px;
+    background: #ffffff;
+    border: 1px solid rgba(14, 42, 58, 0.14);
+    border-radius: 10px;
+    padding: 9px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .nb-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #0e2a3a;
+  }
+  .nb-badge {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    font-weight: 600;
+    color: #0d7a58;
+    background: #e9f7f1;
+    border-radius: 5px;
+    padding: 2px 7px;
+  }
+  .nb-right {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #5b6e79;
+    white-space: nowrap;
+  }
 
   .tip-line {
     padding: 14px 20px;
@@ -643,6 +677,10 @@ ${FONTS_HEAD}
             <div class="cc-tag">REAL-TIME TRANSIT</div>
           </div>
           <div class="cc-desc">Google Maps ในเกาหลีใต้นำทางเดินเท้าและรถไฟได้ไม่ครบ ควรใช้ <b>Naver Map</b> หรือ <b>KakaoMap</b><br>เช็กรอบรถไฟสดและทักนัดเพื่อนได้สะดวกตลอดการเดินทางออกนอกเมือง</div>
+          <div class="naver-bar">
+            <div class="nb-left"><span class="nb-badge">NAVER MAP</span><span><b>백양리역</b> · Baegyangni Station → Elysian Gangchon</span></div>
+            <div class="nb-right">LIVE TRANSIT · 5G</div>
+          </div>
         </div>
 
         <div class="check-card">
@@ -840,8 +878,8 @@ ${FONTS_HEAD}
 
         <div class="ledger-row">
           <div>
-            <div class="lr-name">Vacay eSIM เกาหลี (เมนูไทย)</div>
-            <div class="lr-meta">รองรับสแกนจ่าย <b>PromptPay</b> ไม่ต้องใช้บัตรเครดิต · โค้ดส่วนลด: <span class="keycap">THAF-TIWE</span></div>
+            <div class="lr-name">Vacay eSIM เกาหลี (เมนูไทย · จ่าย PromptPay)</div>
+            <div class="lr-meta">โปร 1–31 ธ.ค. ใส่ครบ 2 โค้ด: <span class="keycap">12DECAFF</span> ลด 12% (ขั้นต่ำ ฿199) + <span class="keycap">THAF-TIWE</span> ลดเพิ่ม 5%</div>
           </div>
           <div class="lr-price-col">
             <div class="lr-price" style="font-size:22px;">PromptPay</div>

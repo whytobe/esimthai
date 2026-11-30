@@ -505,15 +505,62 @@ ${FONTS_HEAD}
   }
 
   .case-list {
-    padding: 28px 32px 24px;
+    padding: 18px 32px 18px;
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 14px;
   }
+  .ui-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 2px;
+  }
+  .mini-phone {
+    background: #ffffff;
+    border: 1px solid rgba(14, 42, 58, 0.16);
+    border-radius: 12px;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .mini-phone.ok {
+    border-color: rgba(13, 122, 88, 0.34);
+  }
+  .mp-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    font-weight: 600;
+    color: #5c6d77;
+  }
+  .mini-phone.ok .mp-bar .mp-status { color: #0d7a58; }
+  .mini-phone:not(.ok) .mp-bar .mp-status { color: #9a5d00; }
+  .mp-field {
+    background: #f5f3ed;
+    border: 1px solid rgba(14, 42, 58, 0.10);
+    border-radius: 8px;
+    padding: 7px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15.5px;
+    color: #0e2a3a;
+  }
+  .mp-field code {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0d7a58;
+  }
+  .mini-phone:not(.ok) .mp-field code { color: #9a5d00; }
   .case-block {
     border: 1px solid rgba(14, 42, 58, 0.12);
     border-radius: 16px;
-    padding: 24px 26px;
+    padding: 18px 22px;
     background: #f8f6f0;
   }
   .case-block.rec {
@@ -615,6 +662,17 @@ ${FONTS_HEAD}
       </div>
 
       <div class="case-list">
+        <div class="ui-strip">
+          <div class="mini-phone ok">
+            <div class="mp-bar"><span>ALIPAY · SIGN UP</span><span class="mp-status">เบอร์ไทย +66 ใช้ได้</span></div>
+            <div class="mp-field"><span>Region: <b>Thailand</b></span><code>+66 •••</code></div>
+          </div>
+          <div class="mini-phone">
+            <div class="mp-bar"><span>MEITUAN · DELIVERY</span><span class="mp-status">ขอรหัสยืนยัน / เบอร์ติดต่อ</span></div>
+            <div class="mp-field"><span>SMS / Rider Call</span><code>CHECK +86</code></div>
+          </div>
+        </div>
+
         <div class="case-block rec">
           <div class="cb-top">
             <div class="cb-title">1. สแกนจ่ายหน้าร้าน · คาเฟ่ · แผนที่ · LINE</div>
@@ -691,13 +749,13 @@ ${FONTS_HEAD}
   }
 
   .steps {
-    padding: 18px 32px 20px;
+    padding: 12px 32px 14px;
   }
   .step-row {
     display: flex;
     align-items: flex-start;
     gap: 22px;
-    padding: 28px 0;
+    padding: 20px 0;
     border-bottom: 1px solid rgba(14, 42, 58, 0.10);
   }
   .step-row:last-child {
@@ -741,10 +799,54 @@ ${FONTS_HEAD}
     font-weight: 700;
     color: #0e2a3a;
   }
+  .ios-switches {
+    margin-top: 12px;
+    background: #ffffff;
+    border: 1px solid rgba(14, 42, 58, 0.14);
+    border-radius: 12px;
+    padding: 10px 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .sw-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 14.5px;
+    color: #253640;
+    padding-right: 10px;
+    border-right: 1px solid rgba(14, 42, 58, 0.08);
+  }
+  .sw-item:last-child { border-right: none; padding-right: 0; }
+  .sw-label b { display: block; font-size: 15px; color: #0e2a3a; line-height: 1.2; }
+  .sw-label span { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; color: #5c6d77; }
+  .toggle {
+    width: 38px;
+    height: 22px;
+    border-radius: 999px;
+    background: #cfd7dc;
+    position: relative;
+    flex-shrink: 0;
+  }
+  .toggle::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.18);
+  }
+  .toggle.on { background: #0d7a58; }
+  .toggle.on::after { left: 19px; }
 
   .cross-note {
-    margin: 10px 32px 30px;
-    padding: 18px 22px;
+    margin: 6px 32px 24px;
+    padding: 16px 22px;
     background: #f4f1ea;
     border: 1px solid rgba(14, 42, 58, 0.12);
     border-radius: 12px;
@@ -818,6 +920,20 @@ ${FONTS_HEAD}
           <div class="step-body">
             <div class="step-title">ตั้ง 2 ซิมให้รับ SMS / OTP ธนาคารโดยไม่โดนค่าโรมมิ่ง</div>
             <div class="step-desc">สำหรับเครื่องที่รองรับ 2 ซิมพร้อมกัน เปิดสายซิมไทยไว้รับ SMS แต่ <b>ปิด Data Roaming ของซิมไทย</b> และ <b>ปิดการสลับสายเน็ตอัตโนมัติ</b> โดยตั้ง Cellular Data เป็นสาย eSIM จีน</div>
+            <div class="ios-switches">
+              <div class="sw-item">
+                <div class="sw-label"><b>ซิมไทย Roaming</b><span>OFF กันเน็ตรั่ว</span></div>
+                <div class="toggle"></div>
+              </div>
+              <div class="sw-item">
+                <div class="sw-label"><b>Data Switching</b><span>OFF ห้ามสลับสาย</span></div>
+                <div class="toggle"></div>
+              </div>
+              <div class="sw-item">
+                <div class="sw-label"><b>eSIM จีน Data</b><span>ON ใช้สายนี้</span></div>
+                <div class="toggle on"></div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -1024,8 +1140,8 @@ ${FONTS_HEAD}
 
         <div class="ledger-row">
           <div>
-            <div class="lr-name">Vacay eSIM จีน (เมนูไทย)</div>
-            <div class="lr-meta">รองรับสแกนจ่าย <b>PromptPay</b> ไม่ต้องใช้บัตรเครดิต · โค้ดส่วนลด: <span class="keycap">THAF-TIWE</span></div>
+            <div class="lr-name">Vacay eSIM จีน (เมนูไทย · จ่าย PromptPay)</div>
+            <div class="lr-meta">โปร 1–31 ธ.ค. ใส่ครบ 2 โค้ด: <span class="keycap">12DECAFF</span> ลด 12% (ขั้นต่ำ ฿199) + <span class="keycap">THAF-TIWE</span> ลดเพิ่ม 5%</div>
           </div>
           <div class="lr-price-col">
             <div class="lr-price" style="font-size:22px;">PromptPay</div>
