@@ -21,6 +21,9 @@ import { fileURLToPath } from 'node:url';
 const require = createRequire(import.meta.url);
 
 export const PROJECT_ROOT = fileURLToPath(new URL('../../', import.meta.url));
+export const CANONICAL_DOMAIN = 'simpainai.isamare.app';
+export const CANONICAL_URL = 'https://simpainai.isamare.app';
+export const BRAND_DISPLAY = 'ซิมไปไหน · SimPaiNai';
 
 export const DEFAULT_PLAYWRIGHT_PATH =
   process.env.PLAYWRIGHT_PATH ||
@@ -28,7 +31,41 @@ export const DEFAULT_PLAYWRIGHT_PATH =
 
 export const FONTS_LINK = `<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700;800&family=Kanit:ital,wght@0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">`;
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700;800&family=Kanit:ital,wght@0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">`;
+
+/**
+ * Primary Brand Typography (Locked v2.1): LINE Seed Sans TH (offline woff2) + IBM Plex Mono.
+ * Falls back cleanly to Google Fonts IBM Plex Sans Thai if offline fonts are absent.
+ */
+export function buildLineSeedFontsHead() {
+  const fontDir = join(PROJECT_ROOT, 'assets/brand/fonts/line-seed-sans-th');
+  const weights = [
+    { file: 'LINESeedSansTH_W_Rg.woff2', weight: 400 },
+    { file: 'LINESeedSansTH_W_Bd.woff2', weight: 700 },
+    { file: 'LINESeedSansTH_W_XBd.woff2', weight: 800 },
+    { file: 'LINESeedSansTH_W_He.woff2', weight: 900 },
+  ];
+
+  const faces = [];
+  for (const { file, weight } of weights) {
+    const full = join(fontDir, file);
+    if (existsSync(full)) {
+      const dataUri = `data:font/woff2;base64,${readFileSync(full).toString('base64')}`;
+      faces.push(`@font-face {
+        font-family: "LINE Seed Sans TH";
+        src: url("${dataUri}") format("woff2");
+        font-weight: ${weight};
+        font-style: normal;
+        font-display: block;
+      }`);
+    }
+  }
+
+  return `<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+${faces.length ? `<style>\n${faces.join('\n')}\n</style>` : ''}`;
+}
 
 export const BASE_RESET = `
   * { box-sizing: border-box; margin: 0; padding: 0; }

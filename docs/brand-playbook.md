@@ -1,107 +1,130 @@
-# ซิมไปไหน (SimPaiNai) — Brand & Creative Playbook
+# ซิมไปไหน (SimPaiNai) — Brand & Creative Playbook (v2.1 · 2026-11-30)
 
-> **Mission:** Social discovery & relatable travel-survival brand that funnels outbound Thai travelers into [eSIMไทย (`https://esim.whytobe.com/`)](https://esim.whytobe.com/) — aligned with the 11 Jan 2027 organic affiliate experiment goal (zero ad spend, 100% eSIM-monetized content).
-
----
-
-## 1. Brand Positioning & Naming System
-
-- **Display Brand (TikTok / Facebook):** `ซิมไปไหน · SimPaiNai` *(by eSIMไทย)*
-- **Live TikTok Channel (`2026-11-25`):** [`https://www.tiktok.com/@simpainai`](https://www.tiktok.com/@simpainai) *(Display Name: `ซิมไปไหน · SimPaiNai`; rebranded cleanly from `@whytobe_music` / `whytobeats` inside isolated Chrome profile `SimPaiNai`; `simpainai-profile.png` + 3-line Bio live; 5 existing music videos moved to Private `Only me` / 0 public remaining)*
-- **Facebook Page Name:** `ซิมไปไหน SimPaiNai — ทริคเที่ยวและเน็ตต่างประเทศ` *(Category: `Digital creator`; Live URL: `https://www.facebook.com/simpainai` — username `simpainai` active; `simpainai-profile.png` & `simpainai-cover.png` verified live `2026-11-25`; Website UTM link & `Learn More` CTA saved in wizard, public CTA visibility unverified)*
-- **Notion Shared Memory (2026-11-25, read-back verified):**
-  - Playbook Document: [SimPaiNai Brand & Travel-First Mascot Playbook](https://app.notion.com/p/SimPaiNai-Brand-Travel-First-Mascot-Playbook-esim-whytobe-com-4239f1ab89268158bfd6e6e82763c0c1)
-  - Decision Memory: [eSIM Affiliate Brand Identity: ซิมไปไหน (SimPaiNai)](https://app.notion.com/p/eSIM-Affiliate-Brand-Identity-SimPaiNai-Travel-First-Mascot-Universe-4239f1ab8926810d8eecf00324945099)
-- **Role in Funnel:**
-  - **Social Channels (TikTok / Reels / FB):** Stop the scroll with *relatable travel pain & survival moments*, solve real airport/app headaches in 25–35 seconds, and build trust so travelers click the bio/comment link.
-  - **Website (`https://esim.whytobe.com/`):** Act as the neutral Thai comparison hub (THB tables across Airalo, Ubigi, Nomad, SimOptions, Holafly + `TripRecommender` + `NEWTOAIRALO15` 15% discount code) that converts high-intent readers via SubID-tracked affiliate links.
-- **Compliance Guardrail (through 11 Jan 2027):** Travel survival, budget, and app tips on social channels **always bridge back to connectivity / eSIM / `esim.whytobe.com`** — do not branch into promoting unrelated travel products.
+> **Mission:** Social discovery & practical travel-survival brand that funnels outbound Thai travelers into [ซิมไปไหน (`https://simpainai.isamare.app/`)](https://simpainai.isamare.app/) — built for two linked goals:
+> 1. **Urgent Sprint (`2026-12-11`):** Generate **first real affiliate revenue** within 15 days via high-intent, clickable Thai channels & conversion-ready landing pages.
+> 2. **Organic Milestone (`2027-01-11`):** Reach **≥ 30 organic affiliate clicks** across evergreen comparison guides and repeatable social formats.
 
 ---
 
-## 2. Content Ratio Formula (Anti-Info-Dump Rule)
+## 1. Brand Positioning, Canonical Domain, Active Partners & Paid Guardrails
 
-People on TikTok/Reels swipe past plain price tables in 1.5 seconds. Follow the **70 / 20 / 10** feed mix:
-
-- **70% Relatable Travel Pain & Survival Hacks:** Specific airport, train, map, or payment panics every Thai traveler fears (Visit Japan Web freezing at Narita gate, Google Maps showing only straight lines in Seoul, Alipay/LINE failing in Shanghai, Suica top-up needing an active connection).
-- **20% Pain → eSIM Setup & Prevention Bridge:** Short visual fixes (`*#06#` EID check, turning OFF iPhone `Allow Cellular Data Switching` so Thai SIM doesn't trigger shock roaming bills, installing China eSIM before boarding).
-- **10% Direct Budget Comparison & Promo Code:** Concise side-by-side money savers (`Airalo 5GB/7 วัน ฿350` → `~฿298` with `NEWTOAIRALO15` vs `฿399` travel SIM cards) linking straight to comparison tables.
+- **Display Brand (Website / TikTok / Facebook):** `ซิมไปไหน · SimPaiNai` *(retired old brand name `eSIMไทย`)*
+- **Canonical Website Hub (Locked `2026-11-30`):** [`https://simpainai.isamare.app/`](https://simpainai.isamare.app/) *(Astro → Cloudflare Pages; permanent `301` redirect from `esim.whytobe.com/*` and `esim.isamare.app/*` preserving path + UTM via `functions/_middleware.js`; root domain `isamare.app` is reserved for future owner projects and must never be touched)*
+- **Live Channels:**
+  - **TikTok:** [`https://www.tiktok.com/@simpainai`](https://www.tiktok.com/@simpainai) *(Display Name: `ซิมไปไหน · SimPaiNai`; isolated from `@pukpuie`)*
+  - **Facebook Page:** [`https://www.facebook.com/simpainai`](https://www.facebook.com/simpainai) *(`ซิมไปไหน Simpainai`, `asset_id=1374773002395475`)*
+- **Active Affiliate Partners & Neutral Benchmarks (Verified `2026-11-30`):**
+  - **Airalo (Impact):** Global/country eSIMs (`200+` destinations), new-user code **`NEWTOAIRALO15`** (15% off; e.g., Japan 5GB/7d `฿350 → ~฿298`), credit/debit card checkout. *(Never open, click, or curl `airalo.pxf.io` directly.)*
+  - **Vacay (Thai Affiliate):** Thai checkout page with **PromptPay QR** support (fixes Thai non-credit-card drop-off), starts from `฿69` (JP) / `฿89` (CN–HK–MO).
+    - **December Dual-Code Rule (`1–31 ธ.ค. 2569`):** Always specify **both** stacked codes on comparison slides (Slide 3–4) and pinned comments so affiliate commission tracks properly: **`12DECAFF`** (12% off, min `฿199`) + **`THAF-TIWE`** (extra 5% off).
+  - **Neutral Thai Telco Benchmarks (Unbiased Trust):** `AIS SIM2Fly` / `True GO Travel SIM` (`฿399` for 6GB/8–10d with 128 Kbps fallback) — always included honestly when it is the better fit for a traveler.
+  - **Partner Expansion Queue:** Nomad, Ubigi, aloSIM, Trip.com, Klook, Travelpayouts (`docs/partner-expansion-pack.md`).
+- **Paid Ads & Pre-Spend Gate Policy (Hard Standing Rules):**
+  - **Verified Advertiser ONLY:** Use **`Bundit Charoensak`** exclusively for all SimPaiNai Meta Ads campaigns. Never select any other entity or ad account (`INTELHOUSE MARKETING LLC`, `ME CONNECTED INTERNATIONAL COMPANY LIMITED`, `La Fabbrica LLC`, `Omniad Marketing Management`, etc.).
+  - **Budget Hard Cap:** Initial paid testing capped strictly at **`≤ ฿1,000` total** in `LAP Marketing / Love Golden` (`act 904489477697577`). **Never spend money, boost posts, or activate billing without explicit owner payment approval.**
+  - **Pre-Spend Gate:** Ad-grade creative + real-device Safe Zone QA + independent multi-model review (`simpainai-reviewer` on GPT-6.2-Sol + Gemini) + verified click/SubID tracking + explicit stop-loss metrics (`Link CPC`, `LPV → OutboundAffiliateClick`).
+- **Notion Shared Memory (`2026-11-25`):**
+  - [SimPaiNai Brand & Travel-First Mascot Playbook](https://app.notion.com/p/SimPaiNai-Brand-Travel-First-Mascot-Playbook-esim-whytobe-com-4239f1ab89268158bfd6e6e82763c0c1)
+  - [eSIM Affiliate Brand Identity: ซิมไปไหน (SimPaiNai)](https://app.notion.com/p/eSIM-Affiliate-Brand-Identity-SimPaiNai-Travel-First-Mascot-Universe-4239f1ab8926810d8eecf00324945099)
 
 ---
 
-## 3. Character Universe Bible (Multi-Character Collabs)
+## 2. Posting Cadence, Content Mix & Live A/B Learnings
 
-### Lead Hero: **พี่ตั๋ว (Pi Tua)** — Thai Solo Traveler POV
-- **Base & Sheet:** [pi-tua-base.png](../assets/brand/characters/pi-tua-base.png) · [pi-tua-sheet.png](../assets/brand/characters/pi-tua-sheet.png)
-- **Visual Spec:** Stylized 3D chibi young Thai male traveler, emerald green baseball cap (`#0fa47a`), deep aviation navy zip windbreaker (`#0e2a3a`), warm amber passport lanyard and backpack straps (`#e8a13d`), holding smartphone and boarding pass.
-- **Role:** The relatable Thai traveler who stumbles into real trip moments ("นี่มันเราชัด ๆ!") and tests solutions live.
-- **Voice / Tone:** Casual, candid older-brother / travel-friend Thai ("ไปถึงเกตปุ๊บ...", "เกือบโดนค่าโรมมิ่งฟรีแล้วไหมล่ะ").
+### Standing Posting Cadence (Approved `2026-11-28`)
+- **Normal Cadence:** **2 posts/day per platform** (morning/early afternoon + evening, spaced **`≥ 4 hours`** apart on the same platform).
+- **Urgent / Time-Sensitive Queue (Breaking News or Expiring Promos):** Publish **immediately** without waiting for the next day, spaced **`≥ 3–4 hours`** from the previous post.
+- **Hard Cap:** Maximum **3 posts/day per platform** to avoid new-account spam throttling while keeping `4:5` Safe Zone quality on every asset.
+- **Clickable Comment Rule:** Every TikTok & Facebook post gets a clean UTM comment linking directly to the matching `simpainai.isamare.app/blog/...` comparison guide, with clear affiliate disclosure.
 
-### Co-Star Companion: **น้องซิมป๊อก (Nong Simpok)** — Street-Smart Travel Cat
-- **Base & Sheet:** [nong-simpok-base.png](../assets/brand/characters/nong-simpok-base.png) · [nong-simpok-sheet.png](../assets/brand/characters/nong-simpok-sheet.png) · Duo portrait: [duo-hero.png](../assets/brand/characters/duo-hero.png)
-- **Visual Spec:** Expressive 3D vinyl designer-toy brown-and-cream travel cat, round dark retro glasses perched on forehead, deep navy pilot jacket (`#0e2a3a`) with glowing emerald microchip chest badge (`#0fa47a`), warm amber crossbody bag (`#e8a13d`).
-- **Role:** Comic foil & fast-acting survival buddy — panics hilariously when airport Wi-Fi hangs, then pulls out the 5G fix.
-- **Voice / Tone:** Snappy, playful, exaggerated reactions that lock attention in seconds 0–3.
+### Content Ratio Formula (`70 / 20 / 10` — Anti-Info-Dump Rule)
+- **70% Relatable Travel Pain & Survival Hacks:** Specific airport, roaming-bill, OTP, map, train, or Alipay/LINE panics Thai travelers face right before flying.
+- **20% Pain → eSIM Setup & Prevention Bridge:** Visual 3-switch Dual-SIM OTP setup, `*#06#` EID check, day-count & QR expiry rules, cross-border CN–HK–MO routing.
+- **10% Direct Receipt Math & Honest Comparison:** Side-by-side THB math (`Airalo` card vs `Vacay` PromptPay vs `SIM2Fly / True GO`) without promo-spam language.
 
-### Tech Cameo Helper: **น้องชิป (Nong Chip)** — eSIM Signal Spirit
-- **Base Reference:** [nong-chip-base.png](../assets/brand/characters/nong-chip-base.png)
-- **Visual Spec:** Matte navy Pop-Mart-style rounded eSIM toy mascot, glowing 3-arc emerald 5G antenna sprout on head, gold microchip circuit pad emblem on belly, amber bow collar, miniature rolling suitcases.
-- **Role:** Appears cleanly in cameo cutaways whenever explaining technical mechanics (e.g., iPhone `Data Switching`, `*#06#` EID chip check, China roaming gateway bypass without VPN).
+### Live Performance & Creative DNA Learnings (`2026-11-25` → `2026-11-30`)
+- **What wins organically on TikTok:** Loss-aversion & practical checklists dominate — *Roaming Trap* (`312` views / `7` likes), *Japan Budget Math* (`229` views / `3` likes), *Dual-SIM OTP Boarding Pass* (`159` views / `2` likes in 48h — **>2× Style A China**).
+- **What stalls (`0` views — Retired):**
+  - **Zero Promo/Code on Slide 1 Rule:** Overt `% OFF` badges or promo codes on Slide 1 or the first 2 lines of a TikTok caption trigger commercial throttling (*Black Friday `BLACK25`* got `0` views after 43h). Put promo codes ONLY on Slide 3–4 comparison tables and pinned comments.
+  - **Pause AI Mascot TTS Reels on TikTok:** *EP 1* got `0` views after 5 days; prioritize fast-iterating 4:5 photo carousels and authentic UI/POV formats first.
+- **Conversion bottleneck to solve:** Meta Tranche 1 delivered cheap traffic (`฿1.90` CPC, `91` LPV, `~29.7%` LPV → `OutboundAffiliateClick`), so creative must pre-clear the 4 checkout blockers *before* the click: (1) EID / bank SMS OTP fear, (2) Airalo credit-card friction → highlight **Vacay PromptPay**, (3) flying-soon urgency, and (4) day-count / cross-border rules.
 
-### Locked Google Flow Consistency Prompt Prefixes
-Keep character prompts anchored word-for-word when adding reference images in Google Flow:
+---
+
+## 3. Character Universe & Mascot Intensity Modes
+
+### Cast
+- **พี่ตั๋ว (Pi Tua)** — Relatable Thai solo traveler (`#0fa47a` cap, `#0e2a3a` navy jacket, `#e8a13d` amber lanyard) · [base](../assets/brand/characters/pi-tua-base.png) · [sheet](../assets/brand/characters/pi-tua-sheet.png) · [sticker](../assets/brand/stickers/sticker-pi-tua-clean.png)
+- **น้องซิมป๊อก (Nong Simpok)** — Expressive street-smart travel cat (`#0e2a3a` pilot jacket, glowing `#0fa47a` chip badge, `#e8a13d` crossbody bag) · [base](../assets/brand/characters/nong-simpok-base.png) · [sheet](../assets/brand/characters/nong-simpok-sheet.png) · [sticker](../assets/brand/stickers/sticker-nong-simpok.png)
+- **น้องชิป (Nong Chip)** — Tech cameo eSIM spirit for settings/EID cutaways · [base](../assets/brand/characters/nong-chip-base.png) · [sticker](../assets/brand/stickers/sticker-nong-chip.png)
+
+### Mascot Intensity Modes (Match the Format, Don't Force Mascots Everywhere)
+1. **Avatar-Only / Real-Photo & UI First (Default for Master Templates 1–3):** Real hands holding phones, vibrant travel scenes, or native iOS Notes with only the SimPaiNai avatar badge in the header — maximum native trust and zero cartoon clutter.
+2. **Cameo / Sticker Guide (Optional for Boarding Pass & Step Cards):** Small clean sticker cutout beside a boarding pass or checklist stub.
+3. **Full Character Hero (Video Shorts & Seasonal Invites):** พี่ตั๋ว & น้องซิมป๊อก inside real golden-hour travel scenery (never flat empty dark studio backgrounds).
+
+### Locked Google Flow Prompt Prefixes
 - **Pi Tua:** `Stylized 3D Pixar-inspired vinyl toy chibi young Thai male traveler wearing an emerald green cap (#0fa47a), deep aviation navy zip windbreaker (#0e2a3a), amber yellow passport lanyard and backpack straps (#e8a13d)`
 - **Nong Simpok:** `Cute 3D vinyl designer toy brown-and-cream travel cat wearing round dark glasses on forehead, deep navy pilot jacket (#0e2a3a) with glowing emerald green chip badge (#0fa47a), warm amber crossbody bag (#e8a13d)`
 - **Nong Chip:** `Cute matte deep navy Pop Mart vinyl toy buddy mascot (#0e2a3a) with glowing emerald green 3-arc 5G antenna sprout on head (#0fa47a), gold microchip circuit emblem on chest (#e8a13d), amber bow collar`
 
 ---
 
-- **Visual Palette & Scenery Split (Travel Aspiration First Rule):**
-  - **Studio Character Sheets (`assets/brand/characters/*.png`):** Neutral dark studio backgrounds strictly for **Google Flow / AI Ingredient inputs** so the AI focuses 100% on character geometry and outfit consistency.
-  - **All Public-Facing Creatives (`simpainai-profile.png`, `simpainai-cover.png`, `creatives/*.png`, social videos):** NEVER leave cold empty studio backgrounds — immerse **พี่ตั๋ว & น้องซิมป๊อก** directly inside **inviting travel landmarks, golden-hour skies, bullet trains, night food markets, sakura streets, and joyful vacation energy** so viewers feel invited to travel first, then discover seamless eSIM connectivity!
-- **Color Tokens:**
-  - **Aviation Navy:** `#0e2a3a` (Readable gradient scrims, jackets, contrast plates)
-  - **Signal Emerald:** `#0fa47a` (Active 5G connection, status dot, CTA highlight)
-  - **Boarding Amber:** `#e8a13d` (Sunset travel warmth, accents, promo highlights)
-  - **Ticket Paper:** `#f4f6f5` (Clean light surfaces / comparison cards)
-- **Social Brand & Travel Campaign Assets:**
-  - Avatar (`1024×1024` Mt. Fuji + Sakura + Duo): [simpainai-profile.png](../assets/brand/simpainai-profile.png)
-  - Facebook Cover (`1640×924` Panorama Viewpoint + Shinkansen + Mt. Fuji): [simpainai-cover.png](../assets/brand/simpainai-cover.png)
-  - Vertical Travel Invite Creatives (`1080×1920`, Reels/Stories/TikTok Video): [post-japan-invite.png](../assets/brand/creatives/post-japan-invite.png), [post-seoul-night-invite.png](../assets/brand/creatives/post-seoul-night-invite.png), [post-china-shanghai-invite.png](../assets/brand/creatives/post-china-shanghai-invite.png), [post-preflight-lantern-invite.png](../assets/brand/creatives/post-preflight-lantern-invite.png), [post-japan-ramen-invite.png](../assets/brand/creatives/post-japan-ramen-invite.png)
-  - Feed `4:5` Travel Invite Creatives (`1080×1350`, FB/IG Feed Safe Zone verified): [post-preflight-lantern-invite-4x5.png](../assets/brand/creatives/post-preflight-lantern-invite-4x5.png), [post-japan-ramen-invite-4x5.png](../assets/brand/creatives/post-japan-ramen-invite-4x5.png)
+## 4. Locked Visual Identity, Master Template System (v2.1) & Safe Zones
 
-### Aspect Ratio & Real-Device Mobile Safe Zone Rules (Permanent — Verified on iPhone 15 Pro Max, 2026-11-27)
+### Core Brand Tokens & Typography (Locked `2026-11-30`)
+- **Aviation Navy:** `#0e2a3a` (Primary anchor plates, SIM tags, high-contrast ink)
+- **Signal Emerald:** `#0fa47a` / highlight `#4ef2be` (Active 5G status, winning recommendation, price emphasis)
+- **Boarding Amber:** `#e8a13d` / highlight `#ffd166` (Hook ribbons, urgency tags, PromptPay highlights)
+- **Ticket / Note Paper:** `#f7f4ee` / `#f4f6f5` (Warm tactile paper & iOS Notes surfaces)
+- **Primary Typography (OFL — Commercial Safe):**
+  - **Thai Display & Body:** **`LINE Seed Sans TH`** (`400` Regular, `700` Bold, `800` ExtraBold / `900` Heavy for display hooks & hero price numerals) — offline font files committed in [`assets/brand/fonts/line-seed-sans-th/`](../assets/brand/fonts/line-seed-sans-th/) and exposed via `buildLineSeedFontsHead()` in [`scripts/lib/carousel-kit.mjs`](../scripts/lib/carousel-kit.mjs). *(Replaced `Kanit 900`.)*
+  - **Prices, Specs, Route & Promo Codes:** **`IBM Plex Mono`** (`400`–`700`, `tabular-nums`).
 
-Real-device testing on the Facebook iOS app (iPhone 15 Pro Max) confirmed two hard clipping risks: (1) `9:16` images posted to Feed are center-cropped to `4:5`, slicing off top headlines and bottom cards, and (2) fullscreen photo view overlays page name, caption, and Boost/action chrome across the bottom strip of the image. Every SimPaiNai asset MUST enforce the rules below:
+### Anti-Stiff Visual DNA (Extracted from 10 Live Competitor Creatives — [competitor-creative-dna.md](competitor-creative-dna.md))
+Never build social graphics like sterile 3-column SaaS pricing tables. Every SimPaiNai visual must apply these 5 competitor-proven rules:
+1. **Tangible Foreground Object or Real Travel Scene:** Use a real hand holding a phone, a physical SIM-tag bevel, or a vibrant destination street so the viewer gets travel context in `< 0.5s`.
+2. **One Dominant Price / Hook Anchor:** Make the primary winning price or travel question unmistakably dominant in scale (`64–112px`), paired tightly with `country + days + GB`. Never repeat the same price or promo code twice on one frame.
+3. **Controlled Asymmetry & Layering:** Use 2–3 distinct depth layers (bokeh landmark backdrop → foreground card/object → subtle `±1–2°` tilted callout or dashed pointer arrow) rather than rigid symmetric HTML grids.
+4. **Native UI Proof for High Saves:** Show crisp iOS toggles, real plan cards, or iOS Notes checklists with highlighter sweeps and hand-drawn marker circles.
+5. **Conversational Thai Line Rhythm:** 1–2 line spoken-Thai hooks with crisp bottom-vowel clearance and zero single-word Thai orphans.
 
-1. **Facebook / Instagram Feed Static Posts, Carousels & Feed Ads:**
-   - **MUST be `4:5` (`1080×1350`) ONLY.** Never publish `9:16` (`1080×1920`) static graphics to Feed.
-   - **Strict Safe Zone (`1080×1350`):** Place **all critical text, headlines, prices, coupons, URLs, and CTA notes inside `y = 60..1160 px` and `x = 54..1026 px`** (left/right margin `>= 54 px`).
-   - **Bottom 190 px (`y = 1160..1350 px`) MUST stay free of critical text** — use only clean background scenery or non-essential lower mascot feet/art so fullscreen FB/TikTok caption overlays never cover readable copy.
-2. **Reels / Stories / TikTok Video (`9:16`, `1080×1920`) ONLY:**
-   - **Strict Safe Zone (`1080×1920`):** Place **all critical text, logos, headlines, mascot faces, prices, and coupons inside `y = 320..1440 px`** (reserve top `320 px` and bottom `480 px` for mobile status/search bars and caption/action overlays).
-   - For **Meta Reels Ads**, follow the even tighter `x = 65..1015 px`, `y = 269..1248 px` box verified by `simpainai-reviewer`.
-3. **Zero Fake Clickable Buttons & Zero Overclaim:**
-   - Never draw pill/button elements that mimic clickable UI buttons; keep closing URLs and prompts as clean editorial text so native platform buttons work cleanly.
+### Locked 3-Template Master System (`assets/brand/master-templates/` · Owner Approved `2026-11-30`)
+Rendered via [`scripts/render-master-templates.mjs`](../scripts/render-master-templates.mjs) (all `4:5` `1080×1350`, `simpainai.isamare.app`, `ซิมไปไหน · SimPaiNai`):
+
+| Master Template | Reference File | Competitor DNA | Primary Role in Production |
+| --- | --- | --- | --- |
+| **Master 1 · Hand-Held Phone POV** | [`master-1-hand-phone-pov.png`](../assets/brand/master-templates/master-1-hand-phone-pov.png) | Saily (180d Meta) × Lemon8 Proof | **Meta Feed Ads, POV Plan-Picker & Phone-Settings Proof** (real hand holding iPhone over destination bokeh + clean screen UI + curved dashed callout notes — zero duplicated prices/codes). |
+| **Master 2 · SIM-Tag Editorial** | [`master-2-sim-tag-editorial.png`](../assets/brand/master-templates/master-2-sim-tag-editorial.png) | Nomad (1.3M reach) × Klook × Lemon8 | **Primary Destination Cover & Price-Comparison Anchor** (sunlit landmark photo + tilted corner-cut physical SIM tag for hero option overlapping perforated ticket stub + benchmark tag). *For TikTok Slide 1 covers, omit promo codes from Slide 1 and reveal codes on Slide 3–4.* |
+| **Master 3 · Native Travel Notes** | [`master-3-native-travel-guide.png`](../assets/brand/master-templates/master-3-native-travel-guide.png) | Airalo Notes (179d Meta) × Lemon8 (144K views / 1,293 saves) | **High-Save Checklists, Pre-Flight Guides & 3-Second Cheat Sheets** (taped tilted iOS Notes card over destination bokeh + highlighter headline + hand-drawn marker circle + bottom-right summary sticky card). |
+
+- **Creative Team Division of Labor:**
+  - **`simpainai-art` (Brand Art Director):** Owns Master Templates, visual taste evolution, new template prototypes, and art-direction audits.
+  - **`simpainai-creator` (Creative & Visual Director):** Runs daily batch production (`scripts/render-*.mjs`), adapts Master 1–3 into 4-slide carousels and ad variants, and runs visual + bounding-box QA.
+  - **`simpainai-reviewer` (Adversarial Reviewer):** Independent cross-model compliance & conversion review before any paid ad spend.
+
+### Aspect Ratio & Real-Device Mobile Safe Zone Rules (Permanent — Verified on iPhone 15 Pro Max, `2026-11-27`)
+1. **Facebook / Instagram Feed Static Posts, Carousels & Feed Ads (`4:5`, `1080×1350` ONLY):**
+   - Never publish `9:16` (`1080×1920`) static graphics to Feed (iOS FB center-crops to `4:5`, slicing headlines and bottom bars).
+   - **Strict Safe Zone:** Keep **all critical text, headlines, prices, coupons, URLs, and CTA notes inside `y = 60..1160 px` and `x = 54..1026 px`** (bottom `190 px`, `y = 1160..1350 px`, free of critical text).
+2. **Reels / Stories / TikTok Video (`9:16`, `1080×1920` ONLY):**
+   - **Strict Safe Zone:** Keep all critical text, subtitles, logos, mascot faces, prices, and coupons inside **`y = 320..1440 px`**, `x = 65..1015 px` *(Meta Reels Ads: **`y = 269..1248 px`**)*.
+3. **Zero Fake Clickable Buttons & Zero Overclaims:**
+   - Never draw fake pill buttons that mimic native clickable UI; never claim `"100%"` or `"ทดสอบแล้ว"` unless verified firsthand.
 
 ---
 
-## 5. Production Workflow: Google Flow + Music/Lyrics (No LoRA Delay Needed)
+## 5. Short-Video Lab & Conversion Workflow
 
-1. **Why Google Flow First (Instead of Colab LoRA Training):**
-   - Training and validating a multi-character LoRA on Colab takes days before publishing Episode 1, eating into the **11 Jan 2027** sprint window.
-   - Using our pre-rendered **Base Portraits + 2×2 Character Sheets** directly inside **Google Flow ("Ingredients to Video" / Asset Reference)** locks character silhouettes and colors immediately so Episode 1 can ship today. *(Colab LoRA training remains an optional Phase-2 upgrade once top-performing hooks prove ≥ 30 clicks.)*
-2. **Episode Assembly Pipeline:**
-   - Upload `pi-tua-base.png` + `pi-tua-sheet.png` (and `nong-simpok-base.png` / `nong-simpok-sheet.png` or `nong-chip-base.png`) into Google Flow **Ingredients**.
-   - Generate 3–4 short 9:16 vertical shots (`4–6s` each) using the scene prompts in [reels-batch2-mascot.md](reels-batch2-mascot.md).
-   - Overlay authentic Thai phone-screen UI captures (e.g., iPhone Settings, Naver Map, `*#06#`) + bold Thai Hook captions (`1–2 lines`, high contrast).
-   - Add crisp **Lyrics / Music Credit** track:
-     - **Style Prompt:** `Upbeat modern travel lo-fi funk pop, bouncy bassline, crisp airport chime transition at 0:01, light acoustic guitar plucks, cheerful adventurous energy, 118 BPM, clean instrumental bed that leaves room for Thai voiceover`
-     - **Optional 3s Outro Jingle Lyrics:** `ซิมไปไหน ไปไหนก็ต่อติด / บินปุ๊บเน็ตมา ไม่ต้องง้อไวไฟ (Sim-Pai-Nai!)`
-3. **Bio & Link Funnel Setup (Cross-Channel):**
-   - **Display Name:** `ซิมไปไหน SimPaiNai — เพื่อนบินนอก`
-   - **Bio Copy:**
-     `พี่ตั๋ว & น้องซิมป๊อก พาเอาตัวรอดต่างแดน ✈️`
-     `ทริคเน็ตเที่ยวญี่ปุ่น เกาหลี จีน ไต้หวัน + กันเน็ตรั่ว`
-     `โค้ดลด Airalo 15%: NEWTOAIRALO15 👇 ตารางเทียบราคาจริง`
-   - **Bio Link (when unlocked / FB Website):** `https://esim.whytobe.com/?utm_source=social&utm_medium=bio&utm_campaign=simpainai`
+- **4-Angle Video Lab Test Matrix:** Maintained in [video-lab-test-matrix.md](video-lab-test-matrix.md) (`V1` Roaming/OTP Settings Proof, `V2` Japan PromptPay Receipt Math, `V3` CN–HK–MO Border Signal Drop, `V4` When-to-Buy 2-Date Rule) informed by our 8-clip competitor teardown in [viral-video-teardown.md](viral-video-teardown.md).
+- **Hook & Pacing Rules (`18–25s`, `9:16`):**
+  - **0.0–3.0s:** Start directly on the specific travel panic, price question, or real phone switch — **zero intro logo bumper**.
+  - **3–18s:** Deliver 1 visual proof mechanism (real iOS settings toggle, 3-column THB receipt, or route map) with crisp Thai captions (`WhisperX` / `Colab` TTS pipeline in `colab/`) strictly inside `y = 320..1440`.
+  - **18–25s:** One clear save/comment CTA pointing to the exact `simpainai.isamare.app/blog/...` comparison page + affiliate disclosure.
+- **Cross-Channel Bio & Funnel Copy:**
+  - **Display Name:** `ซิมไปไหน · SimPaiNai`
+  - **Bio:**
+    `ทริคเน็ตเที่ยวญี่ปุ่น จีน เกาหลี ไต้หวัน + กันบิลโรมมิ่ง ✈️`
+    `เทียบราคา eSIM จริง: Airalo ลด 15% (NEWTOAIRALO15) · Vacay จ่าย PromptPay`
+    `👇 ตารางเทียบครบทุกประเทศ`
+  - **Bio Link:** `https://simpainai.isamare.app/?utm_source=social&utm_medium=bio&utm_campaign=simpainai`
