@@ -1,7 +1,7 @@
 {
   "driveRootPath": "gdrive:OpenBot-Colab/SimPaiNai-Creative-Factory",
   "driveRootUrl": "https://drive.google.com/drive/folders/15MRxMczEcuyTo-Jd_fJTzyAXRBb7ejmt",
-  "updatedAt": "2026-11-30T09:29:30Z",
+  "updatedAt": "2026-11-30T09:29:45Z",
   "flowCreditsLastKnown": 9660,
   "uploads": [
     {
@@ -12,6 +12,15 @@
       "driveUrl": "https://drive.google.com/drive/folders/14GtPTSocI1uF_ua52Je3hK1hy16p7NZu",
       "status": "uploaded-audit-fixes-in-progress",
       "uploadedAt": "2026-11-30T09:28:47Z"
+    },
+    {
+      "batchId": "2026-11-29-lab-batch1-hold-rework",
+      "category": "videos",
+      "localDir": "colab/outputs/lab-batch1",
+      "drivePath": "gdrive:OpenBot-Colab/SimPaiNai-Creative-Factory/videos/2026-11-29-lab-batch1-hold-rework",
+      "driveUrl": "https://drive.google.com/drive/folders/1__LSaRz79QNltMU7qsnpoyTGAKACpx0_",
+      "status": "uploaded-hold-rework-b-a-c",
+      "uploadedAt": "2026-11-30T09:29:37Z"
     }
   ]
 }
