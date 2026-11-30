@@ -17,7 +17,7 @@
   - **Airalo (Impact):** Global/country eSIMs (`200+` destinations), new-user code **`NEWTOAIRALO15`** (15% off; e.g., Japan 5GB/7d `฿350 → ~฿298`), credit/debit card checkout. *(Never open, click, or curl `airalo.pxf.io` directly.)*
   - **Vacay (Thai Affiliate):** Thai checkout page with **PromptPay QR** support (fixes Thai non-credit-card drop-off), starts from `฿69` (JP) / `฿89` (CN–HK–MO).
     - **December Dual-Code Rule (`1–31 ธ.ค. 2569`):** Always specify **both** stacked codes on comparison slides (Slide 3–4) and pinned comments so affiliate commission tracks properly: **`12DECAFF`** (12% off, min `฿199`) + **`THAF-TIWE`** (extra 5% off).
-  - **Neutral Thai Telco Benchmarks (Unbiased Trust):** `AIS SIM2Fly` / `True GO Travel SIM` (`฿399` for 6GB/8–10d with 128 Kbps fallback) — always included honestly when it is the better fit for a traveler.
+  - **Neutral Thai Telco Benchmarks (Unbiased Trust):** `AIS SIM2Fly 6GB · True GO 6–8GB* / 10 วัน` (`฿399`, with 128 Kbps fallback) — always included honestly when it is the better fit for a traveler.
   - **Partner Expansion Queue:** Nomad, Ubigi, aloSIM, Trip.com, Klook, Travelpayouts (`docs/partner-expansion-pack.md`).
 - **Paid Ads & Pre-Spend Gate Policy (Hard Standing Rules):**
   - **Verified Advertiser ONLY:** Use **`Bundit Charoensak`** exclusively for all SimPaiNai Meta Ads campaigns. Never select any other entity or ad account (`INTELHOUSE MARKETING LLC`, `ME CONNECTED INTERNATIONAL COMPANY LIMITED`, `La Fabbrica LLC`, `Omniad Marketing Management`, etc.).
@@ -79,7 +79,8 @@
 - **Ticket / Note Paper:** `#f7f4ee` / `#f4f6f5` (Warm tactile paper & iOS Notes surfaces)
 - **Primary Typography (OFL — Commercial Safe):**
   - **Thai Display & Body:** **`LINE Seed Sans TH`** (`400` Regular, `700` Bold, `800` ExtraBold / `900` Heavy for display hooks & hero price numerals) — offline font files committed in [`assets/brand/fonts/line-seed-sans-th/`](../assets/brand/fonts/line-seed-sans-th/) and exposed via `buildLineSeedFontsHead()` in [`scripts/lib/carousel-kit.mjs`](../scripts/lib/carousel-kit.mjs). *(Replaced `Kanit 900`.)*
-  - **Prices, Specs, Route & Promo Codes:** **`IBM Plex Mono`** (`400`–`700`, `tabular-nums`).
+  - **Prices, Specs, Routes & URLs:** **`IBM Plex Mono`** (`400`–`700`, `tabular-nums`).
+  - **Promo Codes (`NEWTOAIRALO15`, `12DECAFF`, `THAF-TIWE`):** **`LINE Seed Sans TH` ExtraBold (`800`)** with `letter-spacing: 0.055em` (`.code-font`) so uppercase letter `O` stays wide, round, and 100% distinct from digit `0` on mobile feeds.
 
 ### Anti-Stiff Visual DNA (Extracted from 10 Live Competitor Creatives — [competitor-creative-dna.md](competitor-creative-dna.md))
 Never build social graphics like sterile 3-column SaaS pricing tables. Every SimPaiNai visual must apply these 5 competitor-proven rules:
@@ -89,14 +90,15 @@ Never build social graphics like sterile 3-column SaaS pricing tables. Every Sim
 4. **Native UI Proof for High Saves:** Show crisp iOS toggles, real plan cards, or iOS Notes checklists with highlighter sweeps and hand-drawn marker circles.
 5. **Conversational Thai Line Rhythm:** 1–2 line spoken-Thai hooks with crisp bottom-vowel clearance and zero single-word Thai orphans.
 
-### Locked 3-Template Master System (`assets/brand/master-templates/` · Owner Approved `2026-11-30`)
-Rendered via [`scripts/render-master-templates.mjs`](../scripts/render-master-templates.mjs) (all `4:5` `1080×1350`, `simpainai.isamare.app`, `ซิมไปไหน · SimPaiNai`):
+### Locked Master Template System (`assets/brand/master-templates/` · v2.2 Safe-Zone Polished `2026-11-30`)
+Rendered via [`scripts/render-master-templates.mjs`](../scripts/render-master-templates.mjs) (all `4:5` `1080×1350`, single canonical `simpainai.isamare.app` + short disclosure tucked inside the content container above `y = 1140`, **no redundant dark bottom bar** so `y = 1160..1350` stays 100% clean scenery/hand/bokeh):
 
 | Master Template | Reference File | Competitor DNA | Primary Role in Production |
 | --- | --- | --- | --- |
-| **Master 1 · Hand-Held Phone POV** | [`master-1-hand-phone-pov.png`](../assets/brand/master-templates/master-1-hand-phone-pov.png) | Saily (180d Meta) × Lemon8 Proof | **Meta Feed Ads, POV Plan-Picker & Phone-Settings Proof** (real hand holding iPhone over destination bokeh + clean screen UI + curved dashed callout notes — zero duplicated prices/codes). |
-| **Master 2 · SIM-Tag Editorial** | [`master-2-sim-tag-editorial.png`](../assets/brand/master-templates/master-2-sim-tag-editorial.png) | Nomad (1.3M reach) × Klook × Lemon8 | **Primary Destination Cover & Price-Comparison Anchor** (sunlit landmark photo + tilted corner-cut physical SIM tag for hero option overlapping perforated ticket stub + benchmark tag). *For TikTok Slide 1 covers, omit promo codes from Slide 1 and reveal codes on Slide 3–4.* |
-| **Master 3 · Native Travel Notes** | [`master-3-native-travel-guide.png`](../assets/brand/master-templates/master-3-native-travel-guide.png) | Airalo Notes (179d Meta) × Lemon8 (144K views / 1,293 saves) | **High-Save Checklists, Pre-Flight Guides & 3-Second Cheat Sheets** (taped tilted iOS Notes card over destination bokeh + highlighter headline + hand-drawn marker circle + bottom-right summary sticky card). |
+| **Master 1 · Hand-Held Phone POV** | [`master-1-hand-phone-pov.png`](../assets/brand/master-templates/master-1-hand-phone-pov.png) | Saily (180d Meta) × Lemon8 Proof | **Meta Feed Ads, POV Plan-Picker & Phone-Settings Proof** (enlarged hand+iPhone over destination bokeh + spacious 3-card screen UI legible at 390px + curved dashed callout notes — zero duplicated URLs/prices/codes). |
+| **Master 2 · SIM-Tag Editorial** | [`master-2-sim-tag-editorial.png`](../assets/brand/master-templates/master-2-sim-tag-editorial.png) | Nomad (1.3M reach) × Klook × Lemon8 | **Primary Destination Cover & Price-Comparison Anchor** (sunlit landmark photo + tilted corner-cut physical SIM tag for hero option overlapping perforated ticket stub + accurate Thai telco benchmark tag, with URL & disclosure printed cleanly along the SIM card bottom edge). *For TikTok Slide 1 covers, omit promo codes/% OFF/brands and reveal on Slide 3–4.* |
+| **Master 3 · Native Travel Notes** | [`master-3-native-travel-guide.png`](../assets/brand/master-templates/master-3-native-travel-guide.png) | Airalo Notes (179d Meta) × Lemon8 (144K views / 1,293 saves) | **High-Save Comparison Guides & 3-Second Cheat Sheets (Slide 3–4 / FB Feed)** (floating taped tilted iOS Notes card over destination bokeh + highlighter headline + hand-drawn marker circle + bottom-right summary sticky card). |
+| **Master 3B · TikTok Slide-1 Zero-Promo Cover** | [`master-3b-tiktok-cover-nopromo.png`](../assets/brand/master-templates/master-3b-tiktok-cover-nopromo.png) | Airalo Notes × TikTok Organic Save Winner | **Mandatory TikTok Slide-1 Cover Pattern (Zero Promo on Slide 1)** — floating iOS Notes pre-flight survival checklist with **zero promo codes, zero `% OFF` badges, and zero partner brand names** on Slide 1 to avoid TikTok commercial throttling; transitions smoothly to pricing/codes on Slide 3–4. |
 
 - **Creative Team Division of Labor:**
   - **`simpainai-art` (Brand Art Director):** Owns Master Templates, visual taste evolution, new template prototypes, and art-direction audits.
