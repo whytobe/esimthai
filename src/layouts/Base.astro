@@ -217,8 +217,8 @@ const canonicalUrl = new URL(
         const liveRegion = document.querySelector('[data-copy-live]');
         const copyToast = document.querySelector('[data-copy-toast]');
         let toastTimer = 0;
-        const announceCopy = (code) => {
-          const msg = `คัดลอกโค้ด ${code} แล้ว — วางที่หน้าชำระเงินได้เลย`;
+        const announceCopy = (code, customMsg) => {
+          const msg = customMsg || `คัดลอกโค้ด ${code} แล้ว — วางที่หน้าชำระเงินได้เลย`;
           if (liveRegion) liveRegion.textContent = msg;
           if (copyToast) {
             copyToast.textContent = msg;
@@ -226,9 +226,27 @@ const canonicalUrl = new URL(
             window.clearTimeout(toastTimer);
             toastTimer = window.setTimeout(() => {
               copyToast.classList.remove('is-visible');
-            }, 2600);
+            }, 3000);
           }
         };
+
+        const promoNodes = document.querySelectorAll('[data-promo-until]');
+        if (promoNodes.length > 0) {
+          try {
+            const bangkokToday = new Intl.DateTimeFormat('en-CA', {
+              timeZone: 'Asia/Bangkok',
+              year: 'numeric',
+              month: '2-digit',
+              day: '2-digit',
+            }).format(new Date());
+            promoNodes.forEach((el) => {
+              const until = el.getAttribute('data-promo-until');
+              if (until && bangkokToday > until) {
+                el.hidden = true;
+              }
+            });
+          } catch {}
+        }
 
         document.addEventListener('click', (event) => {
           const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
@@ -263,12 +281,13 @@ const canonicalUrl = new URL(
           if (!btn) return;
           const value = btn.getAttribute('data-copy');
           if (!value || !navigator.clipboard) return;
+          const customNote = btn.getAttribute('data-copy-note') || '';
           const original = btn.textContent;
           navigator.clipboard
             .writeText(value)
             .then(() => {
               btn.textContent = 'คัดลอกแล้ว';
-              announceCopy(value);
+              announceCopy(value, customNote);
               window.setTimeout(() => {
                 btn.textContent = original;
               }, 1800);

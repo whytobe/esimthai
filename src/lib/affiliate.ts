@@ -1,6 +1,15 @@
 export const VACAY_REF_PARAM = 'thref=PSXT8BB3';
 export const VACAY_REF_URL = `https://esim.vacay.asia/th/th/?${VACAY_REF_PARAM}`;
 export const VACAY_CODE = 'THAF-TIWE';
+export const VACAY_PROMO = {
+  code: '12DECAFF',
+  affiliateCode: VACAY_CODE,
+  untilIso: '2026-12-31',
+  periodShort: '1–31 ธ.ค. 69',
+  periodFull: '1–31 ธ.ค. 2569',
+  minSpend: '฿199',
+  discountLabel: 'ลด 2 ต่อ 12%+5%',
+} as const;
 
 const VACAY_COUNTRY_PATHS: Record<string, string> = {
   china: 'e-sim/asia/china',

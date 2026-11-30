@@ -1,5 +1,6 @@
 ---
 import { VACAY_CODE, discountedThbPrice, vacayUrlFor } from '../lib/affiliate';
+import VacayPromo from './VacayPromo.astro';
 
 interface Props {
   link: string;
@@ -60,20 +61,9 @@ const vacayHref = vacayUrlFor(slug);
     </a>
   </div>
   <div class="quick-pick__alt">
-    <div class="quick-pick__alt-copy">
-      <strong>จ่าย PromptPay / เมนูไทย?</strong> <strong>Vacay eSIM</strong> · โค้ด
-      <code>{VACAY_CODE}</code>
-      <button
-        class="copy-code"
-        type="button"
-        data-copy={VACAY_CODE}
-        aria-label={`คัดลอกโค้ดส่วนลด Vacay ${VACAY_CODE}`}
-      >
-        คัดลอกโค้ด
-      </button>
-    </div>
+    <VacayPromo variant="bar" />
     <a
-      class="btn btn--secondary"
+      class="btn btn--secondary quick-pick__alt-btn"
       href={vacayHref}
       data-partner="vacay"
       data-autocopy={VACAY_CODE}

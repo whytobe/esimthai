@@ -1,0 +1,59 @@
+---
+import { VACAY_CODE, VACAY_PROMO } from '../lib/affiliate';
+
+interface Props {
+  variant?: 'bar' | 'ticket';
+}
+
+const { variant = 'bar' } = Astro.props;
+const decCopyNote = `คัดลอก ${VACAY_PROMO.code} แล้ว (${VACAY_PROMO.periodShort}) — อย่าลืมใส่คู่ ${VACAY_CODE} เพื่อรับลดเพิ่ม 5%`;
+const affCopyNote = `คัดลอก ${VACAY_CODE} แล้ว — ช่วง ${VACAY_PROMO.periodShort} ใส่คู่ ${VACAY_PROMO.code} ลด 2 ต่อ 12%+5%`;
+---
+
+<div class={`vacay-promo vacay-promo--${variant}`}>
+  <div class="vacay-promo__head">
+    {variant === 'bar' ? (
+      <span>
+        <strong>จ่าย PromptPay / เมนูไทย?</strong> <strong>Vacay eSIM</strong>
+      </span>
+    ) : (
+      <strong>Vacay eSIM · จ่าย PromptPay / เมนูไทย</strong>
+    )}
+    <span class="vacay-promo__badge" data-promo-until={VACAY_PROMO.untilIso}>
+      โปร {VACAY_PROMO.periodShort} · {VACAY_PROMO.discountLabel}
+    </span>
+  </div>
+
+  <div class="vacay-promo__codes">
+    <span class="vacay-promo__pair" data-promo-until={VACAY_PROMO.untilIso}>
+      <span class="vacay-promo__code-label">ใส่คู่กัน:</span>
+      <code>{VACAY_PROMO.code}</code>
+      <button
+        class="copy-code"
+        type="button"
+        data-copy={VACAY_PROMO.code}
+        data-copy-note={decCopyNote}
+        aria-label={`คัดลอกโค้ดส่วนลด Vacay 12% ${VACAY_PROMO.code} สำหรับช่วง ${VACAY_PROMO.periodFull}`}
+      >
+        คัดลอก
+      </button>
+      <span class="vacay-promo__plus" aria-hidden="true">+</span>
+    </span>
+    <span class="vacay-promo__aff">
+      <code>{VACAY_CODE}</code>
+      <button
+        class="copy-code"
+        type="button"
+        data-copy={VACAY_CODE}
+        data-copy-note={affCopyNote}
+        aria-label={`คัดลอกโค้ดส่วนลด Vacay เพิ่ม 5% ${VACAY_CODE}`}
+      >
+        คัดลอก
+      </button>
+    </span>
+  </div>
+
+  <p class="vacay-promo__note" data-promo-until={VACAY_PROMO.untilIso}>
+    ต้องกรอกครบทั้ง 2 โค้ดตอนชำระเงิน · ขั้นต่ำ {VACAY_PROMO.minSpend} · ใช้ได้ทั้งลูกค้าใหม่และเก่า ทุกประเทศ ({VACAY_PROMO.periodFull})
+  </p>
+</div>

@@ -1,5 +1,6 @@
 ---
 import { VACAY_CODE, discountedThbPrice, vacayUrlFor } from '../lib/affiliate';
+import VacayPromo from './VacayPromo.astro';
 
 interface Props {
   link: string;
@@ -44,7 +45,7 @@ const vacayHref = vacayUrlFor(slug);
     </div>
     {code && (
       <p class="affiliate-note">
-        Airalo ลด 15%: <code>{code}</code>{' '}
+        Airalo ลด 15% ลูกค้าใหม่: <code>{code}</code>{' '}
         <button
           class="copy-code"
           type="button"
@@ -53,17 +54,9 @@ const vacayHref = vacayUrlFor(slug);
         >
           คัดลอกโค้ด
         </button>
-        {' · '}Vacay จ่าย PromptPay โค้ด: <code>{VACAY_CODE}</code>{' '}
-        <button
-          class="copy-code"
-          type="button"
-          data-copy={VACAY_CODE}
-          aria-label={`คัดลอกโค้ดส่วนลด Vacay ${VACAY_CODE}`}
-        >
-          คัดลอกโค้ด
-        </button>
       </p>
     )}
+    <VacayPromo variant="ticket" />
   </div>
   <div class="ticket__stub">
     <span class="ticket__stub-label">เน็ต</span>

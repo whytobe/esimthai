@@ -1,5 +1,6 @@
 ---
 import { VACAY_CODE, vacayUrlFor } from '../lib/affiliate';
+import VacayPromo from './VacayPromo.astro';
 
 const PLANS = {
   japan: {
@@ -163,13 +164,25 @@ const initialTier = initial.tiers.standard;
       <a class="btn" data-rec-cta data-partner="airalo" data-autocopy="NEWTOAIRALO15" href={initial.link} rel="sponsored nofollow noopener" target="_blank">
         คัดลอกโค้ด + ไปหน้า Airalo
       </a>
-      <a class="btn btn--secondary" data-rec-vacay data-partner="vacay" data-autocopy={VACAY_CODE} href={initial.vacay} rel="sponsored nofollow noopener" target="_blank">
-        ดูแพ็ก Vacay (PromptPay · โค้ด {VACAY_CODE})
-      </a>
       <a class="recommender__guide" data-rec-guide href={initial.guide}>
         เทียบ 5 ค่ายใน{initial.label} →
       </a>
     </div>
+  </div>
+
+  <div class="recommender__vacay">
+    <VacayPromo variant="bar" />
+    <a
+      class="btn btn--secondary recommender__vacay-btn"
+      data-rec-vacay
+      data-partner="vacay"
+      data-autocopy={VACAY_CODE}
+      href={initial.vacay}
+      rel="sponsored nofollow noopener"
+      target="_blank"
+    >
+      ดูแพ็ก Vacay (PromptPay)
+    </a>
   </div>
 </section>
 
