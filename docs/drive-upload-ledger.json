@@ -1,8 +1,8 @@
 {
   "driveRootPath": "gdrive:OpenBot-Colab/SimPaiNai-Creative-Factory",
   "driveRootUrl": "https://drive.google.com/drive/folders/15MRxMczEcuyTo-Jd_fJTzyAXRBb7ejmt",
-  "updatedAt": "2026-11-30T09:37:00Z",
-  "flowCreditsLastKnown": 9660,
+  "updatedAt": "2026-11-30T09:40:00Z",
+  "flowCreditsLastKnown": 9560,
   "uploads": [
     {
       "batchId": "master-templates-v2.1",
@@ -21,6 +21,15 @@
       "driveUrl": "https://drive.google.com/drive/folders/1__LSaRz79QNltMU7qsnpoyTGAKACpx0_",
       "status": "uploaded-hold-rework-b-a-c",
       "uploadedAt": "2026-11-30T09:29:37Z"
+    },
+    {
+      "batchId": "2026-11-30-img-batch1",
+      "category": "images",
+      "localDir": "assets/creatives/2026-11-30-img-batch1",
+      "drivePath": "gdrive:OpenBot-Colab/SimPaiNai-Creative-Factory/images/2026-11-30-img-batch1",
+      "driveUrl": "https://drive.google.com/drive/folders/1C15RViAfErsuvL1MMNKL3pD1CIa_xN-x",
+      "status": "tier-s-4-of-4",
+      "uploadedAt": "2026-11-30T09:39:50Z"
     }
   ]
 }
