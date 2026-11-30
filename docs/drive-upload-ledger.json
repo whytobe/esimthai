@@ -1,7 +1,7 @@
 {
   "driveRootPath": "gdrive:OpenBot-Colab/SimPaiNai-Creative-Factory",
   "driveRootUrl": "https://drive.google.com/drive/folders/15MRxMczEcuyTo-Jd_fJTzyAXRBb7ejmt",
-  "updatedAt": "2026-11-30T09:40:00Z",
+  "updatedAt": "2026-11-30T09:42:00Z",
   "flowCreditsLastKnown": 9560,
   "uploads": [
     {
@@ -30,6 +30,15 @@
       "driveUrl": "https://drive.google.com/drive/folders/1C15RViAfErsuvL1MMNKL3pD1CIa_xN-x",
       "status": "tier-s-4-of-4",
       "uploadedAt": "2026-11-30T09:39:50Z"
+    },
+    {
+      "batchId": "2026-11-30-lab-batch2",
+      "category": "videos",
+      "localDir": "colab/outputs/lab-batch2",
+      "drivePath": "gdrive:OpenBot-Colab/SimPaiNai-Creative-Factory/videos/2026-11-30-lab-batch2",
+      "driveUrl": "https://drive.google.com/drive/folders/1iMV4hq0Q7cj-r-1ycLukW11C9jMLrEUO",
+      "status": "uploaded-pending-reviewer",
+      "uploadedAt": "2026-11-30T09:41:45Z"
     }
   ]
 }
