@@ -56,18 +56,20 @@ const canonicalUrl = new URL(
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/LINESeedSansTH_W_Rg.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/LINESeedSansTH_W_Bd.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="dns-prefetch" href="https://connect.facebook.net" />
     <link
       rel="preload"
       as="style"
-      href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript>
       <link
-        href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap"
         rel="stylesheet"
       />
     </noscript>
@@ -282,14 +284,22 @@ const canonicalUrl = new URL(
           const value = btn.getAttribute('data-copy');
           if (!value || !navigator.clipboard) return;
           const customNote = btn.getAttribute('data-copy-note') || '';
-          const original = btn.textContent;
+          const labelEl = btn.querySelector('.copy-code__label') || btn;
+          if (!btn.dataset.originalLabel) {
+            btn.dataset.originalLabel = (labelEl.textContent || '').trim() || 'คัดลอก';
+          }
+          const original = btn.dataset.originalLabel;
           navigator.clipboard
             .writeText(value)
             .then(() => {
-              btn.textContent = 'คัดลอกแล้ว';
+              btn.setAttribute('data-copied', 'true');
+              labelEl.textContent = 'คัดลอกแล้ว';
               announceCopy(value, customNote);
-              window.setTimeout(() => {
-                btn.textContent = original;
+              if (btn.__spnCopyTimer) window.clearTimeout(btn.__spnCopyTimer);
+              btn.__spnCopyTimer = window.setTimeout(() => {
+                btn.removeAttribute('data-copied');
+                labelEl.textContent = original;
+                btn.__spnCopyTimer = 0;
               }, 1800);
             })
             .catch(() => {});
