@@ -34,7 +34,7 @@ const stickyPrice = recommend
 
 const canonicalUrl = new URL(
   Astro.url.pathname,
-  Astro.site ?? 'https://esim.whytobe.com'
+  Astro.site ?? 'https://simpainai.isamare.app'
 ).toString();
 
 const graphNodes: Record<string, unknown>[] = [
@@ -42,15 +42,15 @@ const graphNodes: Record<string, unknown>[] = [
     '@type': 'Article',
     headline: title,
     description,
-    image: 'https://esim.whytobe.com/og-default.png',
+    image: 'https://simpainai.isamare.app/og-default.png',
     datePublished: date.toISOString(),
     dateModified: effectiveModified.toISOString(),
     inLanguage: 'th-TH',
     mainEntityOfPage: canonicalUrl,
     publisher: {
       '@type': 'Organization',
-      name: 'eSIMไทย',
-      url: 'https://esim.whytobe.com',
+      name: 'ซิมไปไหน (SimPaiNai)',
+      url: 'https://simpainai.isamare.app',
     },
   },
   {
@@ -60,7 +60,7 @@ const graphNodes: Record<string, unknown>[] = [
         '@type': 'ListItem',
         position: 1,
         name: 'หน้าแรก',
-        item: 'https://esim.whytobe.com/',
+        item: 'https://simpainai.isamare.app/',
       },
       {
         '@type': 'ListItem',

@@ -53,9 +53,10 @@ def og_card() -> str:
   <rect x="44" y="120" width="1112" height="34" fill="{NAVY}"/>
 
   <!-- Brand -->
-  <text x="92" y="114" font-family="{FONT_TH}" font-size="44" font-weight="700" fill="{WHITE}">eSIMไทย</text>
-  <circle cx="272" cy="100" r="9" fill="{GREEN}"/>
-  <text x="920" y="108" font-family="{FONT_MONO}" font-size="22" font-weight="700" fill="{GREEN}">esim.whytobe.com</text>
+  <text x="92" y="114" font-family="{FONT_TH}" font-size="44" font-weight="700" fill="{WHITE}">ซิมไปไหน</text>
+  <circle cx="290" cy="100" r="9" fill="{GREEN}"/>
+  <text x="314" y="112" font-family="{FONT_MONO}" font-size="24" font-weight="700" fill="{LINE}">SimPaiNai</text>
+  <text x="1112" y="108" text-anchor="end" font-family="{FONT_MONO}" font-size="22" font-weight="700" fill="{GREEN}">simpainai.isamare.app</text>
 
   <!-- Headline -->
   <text x="92" y="238" font-family="{FONT_TH}" font-size="52" font-weight="700" fill="{NAVY}">เปรียบเทียบราคา eSIM จริง</text>

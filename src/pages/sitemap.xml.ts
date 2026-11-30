@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 
-const SITE = 'https://esim.whytobe.com';
+const SITE = 'https://simpainai.isamare.app';
 
 function escapeXml(value: string): string {
   return value
