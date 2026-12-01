@@ -11,10 +11,12 @@
  * Output: assets/carousels/angle-k-china-food-number/slide-01.png .. slide-04.png
  */
 import { createRequire } from 'node:module';
-import { mkdirSync, existsSync, readFileSync } from 'node:fs';
+import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   PROJECT_ROOT,
+  CANONICAL_DOMAIN,
+  buildLineSeedFontsHead,
   DEFAULT_PLAYWRIGHT_PATH,
   toDataUri,
   getBrandAvatar,
@@ -23,40 +25,7 @@ import {
 const require = createRequire(import.meta.url);
 const OUT_DIR = join(PROJECT_ROOT, 'assets/carousels/angle-k-china-food-number');
 
-function buildFontsHead() {
-  const fontDir = join(PROJECT_ROOT, 'assets/brand/fonts/line-seed-sans-th');
-  const rgPath = join(fontDir, 'LINESeedSansTH_W_Rg.woff2');
-  const bdPath = join(fontDir, 'LINESeedSansTH_W_Bd.woff2');
-
-  let localFace = '';
-  if (existsSync(rgPath) && existsSync(bdPath)) {
-    const lsRg = `data:font/woff2;base64,${readFileSync(rgPath).toString('base64')}`;
-    const lsBd = `data:font/woff2;base64,${readFileSync(bdPath).toString('base64')}`;
-    localFace = `<style>
-      @font-face {
-        font-family: "LINE Seed Sans TH";
-        src: url("${lsRg}") format("woff2");
-        font-weight: 400;
-        font-style: normal;
-        font-display: block;
-      }
-      @font-face {
-        font-family: "LINE Seed Sans TH";
-        src: url("${lsBd}") format("woff2");
-        font-weight: 700;
-        font-style: normal;
-        font-display: block;
-      }
-    </style>`;
-  }
-
-  return `<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
-${localFace}`;
-}
-
-const FONTS_HEAD = buildFontsHead();
+const FONTS_HEAD = buildLineSeedFontsHead();
 
 const SHARED_CSS = `
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -461,7 +430,7 @@ ${FONTS_HEAD}
 
     <footer class="safe-footer" data-safe-check="footer">
       <span>ปัดขวาดูวิธีแยก 2 กรณีให้ชัดก่อนจ่ายเงิน →</span>
-      <span class="dom">esim.whytobe.com/blog/esim-china/</span>
+      <span class="dom">${CANONICAL_DOMAIN}/blog/esim-china/</span>
     </footer>
   </div>
 </body>
@@ -705,7 +674,7 @@ ${FONTS_HEAD}
 
     <footer class="safe-footer" data-safe-check="footer">
       <span>ปัดขวาดู 3 จุดเช็กลิสต์กันพลาดหน้างานในจีน →</span>
-      <span class="dom">esim.whytobe.com/blog/esim-china/</span>
+      <span class="dom">${CANONICAL_DOMAIN}/blog/esim-china/</span>
     </footer>
   </div>
 </body>
@@ -946,7 +915,7 @@ ${FONTS_HEAD}
 
     <footer class="safe-footer" data-safe-check="footer">
       <span>ปัดขวาดูตารางเทียบแพ็กเน็ตจีนจริง + โค้ดส่วนลด →</span>
-      <span class="dom">esim.whytobe.com/blog/esim-china/</span>
+      <span class="dom">${CANONICAL_DOMAIN}/blog/esim-china/</span>
     </footer>
   </div>
 </body>
@@ -1169,7 +1138,7 @@ ${FONTS_HEAD}
 
       <div class="stub-bottom">
         <div class="sb-left">
-          <div class="sb-url">อ่านตารางเทียบครบทุกค่าย → <code>esim.whytobe.com/blog/esim-china/</code></div>
+          <div class="sb-url">อ่านตารางเทียบครบทุกค่าย → <code>${CANONICAL_DOMAIN}/blog/esim-china/</code></div>
           <div class="sb-note">หมายเหตุ: บทความและโค้ดส่วนลดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม · ตรวจราคา Airalo 24 พ.ย. 2569 กรุณาเช็กราคาล่าสุดหน้าแพ็กก่อนซื้อครับ</div>
         </div>
         <img class="sb-cat" src="${simPok}" alt="">
@@ -1211,8 +1180,15 @@ async function main() {
 
     for (const slide of slides) {
       await page.setContent(slide.html, { waitUntil: 'networkidle' });
-      const audit = await page.evaluate(async () => {
+      const audit = await page.evaluate(async (domain) => {
         await document.fonts.ready;
+        const thaiFonts = await document.fonts.load('700 24px "LINE Seed Sans TH"', 'ซิมไปไหน');
+        if (!thaiFonts.length || thaiFonts.some((font) => font.status !== 'loaded')) {
+          throw new Error('LINE Seed Sans TH did not load');
+        }
+        if (!document.body.innerText.includes(domain)) {
+          throw new Error('Canonical domain is missing from the slide');
+        }
         const loaded = [...document.fonts]
           .filter((f) => f.status === 'loaded')
           .map((f) => `${f.family}:${f.weight}`);
@@ -1231,7 +1207,7 @@ async function main() {
         const minLeft = checked.reduce((a, c) => Math.min(a, c.left), 9999);
         const maxRight = checked.reduce((a, c) => Math.max(a, c.right), 0);
         return { fonts: [...new Set(loaded)], checked, minTop, maxBottom, minLeft, maxRight };
-      });
+      }, CANONICAL_DOMAIN);
 
       const dest = join(OUT_DIR, slide.file);
       await page.screenshot({ path: dest, type: 'png', fullPage: false });

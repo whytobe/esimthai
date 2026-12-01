@@ -15,8 +15,9 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   PROJECT_ROOT,
+  CANONICAL_DOMAIN,
+  buildLineSeedFontsHead,
   DEFAULT_PLAYWRIGHT_PATH,
-  FONTS_LINK,
   toDataUri,
   getBrandAvatar,
 } from './lib/carousel-kit.mjs';
@@ -25,13 +26,15 @@ const require = createRequire(import.meta.url);
 const OUT_DIR = join(PROJECT_ROOT, 'assets/carousels/angle-i-singapore-bts-dec');
 const SRC_DIR = join(OUT_DIR, '_src');
 
+const FONTS_HEAD = buildLineSeedFontsHead();
+
 const SHARED_CSS = `
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body {
     width: 1080px;
     height: 1350px;
     overflow: hidden;
-    font-family: "Anuphan", "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     -webkit-font-smoothing: antialiased;
     text-rendering: geometricPrecision;
   }
@@ -75,16 +78,16 @@ const SHARED_CSS = `
   }
   .brand-text { display: flex; flex-direction: column; gap: 1px; }
   .brand-name {
-    font-family: "Kanit", sans-serif; font-size: 22px; font-weight: 800;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 22px; font-weight: 800;
     color: #ffffff; line-height: 1.08;
     text-shadow: 0 2px 8px rgba(0,0,0,0.65);
   }
   .brand-issue {
-    font-family: "JetBrains Mono", monospace; font-size: 13px; font-weight: 700;
+    font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 700;
     color: #ffd166; letter-spacing: 1.3px; text-transform: uppercase;
   }
   .page-pill {
-    font-family: "JetBrains Mono", monospace; font-size: 18px; font-weight: 800;
+    font-family: "IBM Plex Mono", monospace; font-size: 18px; font-weight: 800;
     color: #e9fff7; background: rgba(14, 42, 58, 0.78);
     backdrop-filter: blur(10px);
     border: 1.5px solid rgba(78, 242, 190, 0.5);
@@ -98,7 +101,7 @@ const SHARED_CSS = `
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #e8f8f3;
@@ -106,7 +109,7 @@ const SHARED_CSS = `
   }
   .safe-footer .accent { color: #ffd166; }
   .safe-footer .domain {
-    font-family: "JetBrains Mono", monospace;
+    font-family: "IBM Plex Mono", monospace;
     font-size: 17px;
     font-weight: 800;
     color: #8bf7d2;
@@ -134,7 +137,7 @@ function buildSlide01({ avatar, coverBg }) {
 <html lang="th">
 <head>
 <meta charset="utf-8">
-${FONTS_LINK}
+${FONTS_HEAD}
 <style>
   ${SHARED_CSS}
   .bg-photo { object-position: center 48%; }
@@ -169,22 +172,22 @@ ${FONTS_LINK}
   .kicker-pill {
     display: inline-flex; align-items: center;
     background: linear-gradient(95deg, #c084fc, #a855f7);
-    color: #ffffff; font-family: "Kanit", sans-serif;
+    color: #ffffff; font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 21px; font-weight: 800; padding: 5px 18px; border-radius: 999px;
     box-shadow: 0 6px 18px rgba(168, 85, 247, 0.42);
   }
   .kicker-route {
-    font-family: "JetBrains Mono", monospace; font-size: 17px; font-weight: 800;
+    font-family: "IBM Plex Mono", monospace; font-size: 17px; font-weight: 800;
     color: #ffd166; letter-spacing: 1.2px;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
   }
   .headline-top {
-    font-family: "Kanit", sans-serif; font-size: 54px; font-weight: 900;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 54px; font-weight: 900;
     color: #ffffff; line-height: 1.14;
     text-shadow: 0 4px 18px rgba(5, 14, 22, 0.94);
   }
   .headline-mega {
-    font-family: "Kanit", sans-serif; font-size: 76px; font-weight: 900;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 76px; font-weight: 900;
     line-height: 1.1; letter-spacing: -0.8px; color: #ffd166;
     -webkit-text-stroke: 2.5px #081a26; paint-order: stroke fill;
     text-shadow: 0 10px 24px rgba(4, 12, 20, 0.92), 0 4px 0 #081a26;
@@ -193,12 +196,12 @@ ${FONTS_LINK}
   .headline-bar {
     margin-top: 10px; display: inline-flex; align-items: center;
     background: linear-gradient(95deg, #0fa47a 0%, #10b981 100%);
-    color: #ffffff; font-family: "Kanit", sans-serif;
+    color: #ffffff; font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 32px; font-weight: 800; padding: 8px 22px; border-radius: 15px;
     box-shadow: 0 10px 24px rgba(15, 164, 122, 0.44), 0 0 0 1.5px rgba(255,255,255,0.22) inset;
   }
   .sub-line {
-    margin-top: 9px; font-family: "Anuphan", sans-serif;
+    margin-top: 9px; font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 22px; font-weight: 700; color: #eef7ff;
     text-shadow: 0 2px 12px rgba(4, 14, 22, 0.95);
   }
@@ -225,7 +228,7 @@ ${FONTS_LINK}
     gap: 14px;
   }
   .teaser-left {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 23px;
     font-weight: 700;
     color: #ffffff;
@@ -233,7 +236,7 @@ ${FONTS_LINK}
   }
   .teaser-left b { color: #ffd166; }
   .teaser-tag {
-    font-family: "JetBrains Mono", monospace;
+    font-family: "IBM Plex Mono", monospace;
     font-size: 15px;
     font-weight: 800;
     color: #9bf9da;
@@ -249,13 +252,13 @@ ${FONTS_LINK}
     justify-content: space-between;
     padding-top: 8px;
     border-top: 1px dashed rgba(255, 255, 255, 0.22);
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 19px;
     font-weight: 700;
     color: #ffd166;
   }
   .teaser-foot .dom {
-    font-family: "JetBrains Mono", monospace;
+    font-family: "IBM Plex Mono", monospace;
     font-size: 16px;
     font-weight: 800;
     color: #8bf7d2;
@@ -288,7 +291,7 @@ ${FONTS_LINK}
       </div>
       <div class="teaser-foot">
         <span>ปัดขวาดูวันงาน จุดชมฟรี และแผนเน็ตทั่วเมือง →</span>
-        <span class="dom">esim.whytobe.com</span>
+        <span class="dom">${CANONICAL_DOMAIN}</span>
       </div>
     </section>
   </div>
@@ -304,7 +307,7 @@ function buildSlide02({ avatar, contentBg }) {
 <html lang="th">
 <head>
 <meta charset="utf-8">
-${FONTS_LINK}
+${FONTS_HEAD}
 <style>
   ${SHARED_CSS}
   .bg-photo { object-position: center 45%; }
@@ -325,14 +328,14 @@ ${FONTS_LINK}
     right: 56px;
   }
   .kicker {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 20px;
     font-weight: 800;
     color: #d8b4fe;
     margin-bottom: 4px;
   }
   .title {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 48px;
     font-weight: 900;
     color: #ffffff;
@@ -359,12 +362,12 @@ ${FONTS_LINK}
   }
   .date-box.mint { border-color: rgba(78, 242, 190, 0.58); }
   .db-eyebrow {
-    font-family: "JetBrains Mono", monospace;
+    font-family: "IBM Plex Mono", monospace;
     font-size: 13px; font-weight: 800; color: #d8b4fe; margin-bottom: 4px;
   }
   .date-box.mint .db-eyebrow { color: #6ef7ca; }
   .db-date {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 32px; font-weight: 900; color: #ffd166; line-height: 1.12;
   }
   .db-desc {
@@ -394,14 +397,14 @@ ${FONTS_LINK}
   }
   .card-badge {
     display: inline-block;
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 18px; font-weight: 800;
     padding: 3px 14px; border-radius: 999px; margin-bottom: 8px;
   }
   .badge-green { background: #4ef2be; color: #07221b; }
   .badge-gold  { background: #ffd166; color: #241502; }
   .card-h {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 28px; font-weight: 800; color: #ffffff; line-height: 1.24; margin-bottom: 6px;
   }
   .card-p { font-size: 20px; font-weight: 500; color: #e8f3f8; line-height: 1.42; }
@@ -419,7 +422,7 @@ ${FONTS_LINK}
     color: #0e2a3a;
   }
   .rule-box strong {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 22px; font-weight: 800; color: #0e2a3a; display: block; margin-bottom: 3px;
   }
   .rule-box span { font-size: 19px; font-weight: 600; color: #304b59; line-height: 1.38; }
@@ -486,7 +489,7 @@ function buildSlide03({ avatar, contentBg }) {
 <html lang="th">
 <head>
 <meta charset="utf-8">
-${FONTS_LINK}
+${FONTS_HEAD}
 <style>
   ${SHARED_CSS}
   .bg-photo { object-position: center 72%; }
@@ -507,11 +510,11 @@ ${FONTS_LINK}
     right: 56px;
   }
   .kicker {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 20px; font-weight: 800; color: #6ef7ca; margin-bottom: 4px;
   }
   .title {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 46px; font-weight: 900; color: #ffffff; line-height: 1.15;
   }
   .title span { color: #ffd166; }
@@ -537,9 +540,9 @@ ${FONTS_LINK}
   .st-top {
     display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 5px;
   }
-  .st-h { font-family: "Kanit", sans-serif; font-size: 26px; font-weight: 900; color: #0e2a3a; line-height: 1.2; }
+  .st-h { font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 26px; font-weight: 900; color: #0e2a3a; line-height: 1.2; }
   .st-pill {
-    font-family: "JetBrains Mono", monospace; font-size: 13px; font-weight: 800;
+    font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 800;
     padding: 4px 12px; border-radius: 999px; flex-shrink: 0;
   }
   .sp-green  { background: #dff8ef; color: #0b7a5b; }
@@ -560,7 +563,7 @@ ${FONTS_LINK}
     color: #e9f5f9;
   }
   .ps-k {
-    font-family: "Kanit", sans-serif; font-size: 20px; font-weight: 800; color: #ffd166; margin-bottom: 4px;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 20px; font-weight: 800; color: #ffd166; margin-bottom: 4px;
   }
   .ps-v { font-size: 18.5px; font-weight: 600; color: #e9f5f9; line-height: 1.4; }
   .ps-v b { color: #6ef7ca; font-weight: 700; }
@@ -626,7 +629,7 @@ function buildSlide04({ avatar, contentBg, piTua, simPok }) {
 <html lang="th">
 <head>
 <meta charset="utf-8">
-${FONTS_LINK}
+${FONTS_HEAD}
 <style>
   ${SHARED_CSS}
   .bg-photo { object-position: center 22%; }
@@ -647,11 +650,11 @@ ${FONTS_LINK}
     right: 56px;
   }
   .kicker {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 20px; font-weight: 800; color: #d8b4fe; margin-bottom: 4px;
   }
   .title {
-    font-family: "Kanit", sans-serif;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif;
     font-size: 46px; font-weight: 900; color: #ffffff; line-height: 1.15;
   }
   .title span { color: #ffd166; }
@@ -677,12 +680,12 @@ ${FONTS_LINK}
   .step-num {
     width: 40px; height: 40px; border-radius: 12px;
     background: #0e2a3a; color: #ffd166;
-    font-family: "JetBrains Mono", monospace; font-size: 21px; font-weight: 800;
+    font-family: "IBM Plex Mono", monospace; font-size: 21px; font-weight: 800;
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0; margin-top: 2px;
   }
   .step-h {
-    font-family: "Kanit", sans-serif; font-size: 24px; font-weight: 800; color: #0e2a3a; line-height: 1.24; margin-bottom: 2px;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 24px; font-weight: 800; color: #0e2a3a; line-height: 1.24; margin-bottom: 2px;
   }
   .step-p { font-size: 18.5px; font-weight: 500; color: #324f5e; line-height: 1.36; }
   .step-p b { color: #0e2a3a; font-weight: 700; }
@@ -705,10 +708,10 @@ ${FONTS_LINK}
     margin-bottom: 13px;
   }
   .ticket-title {
-    font-family: "Kanit", sans-serif; font-size: 24px; font-weight: 800; color: #ffd166; line-height: 1.2;
+    font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 24px; font-weight: 800; color: #ffd166; line-height: 1.2;
   }
   .ticket-sub {
-    font-family: "JetBrains Mono", monospace; font-size: 13.5px; font-weight: 700; color: #9bf9da; letter-spacing: 1px;
+    font-family: "IBM Plex Mono", monospace; font-size: 13.5px; font-weight: 700; color: #9bf9da; letter-spacing: 1px;
   }
   .code-grid { display: flex; gap: 13px; padding-right: 184px; }
   .code-box {
@@ -716,8 +719,8 @@ ${FONTS_LINK}
     border: 1.5px solid rgba(255, 255, 255, 0.18);
     border-radius: 15px; padding: 11px 14px;
   }
-  .code-brand { font-family: "Kanit", sans-serif; font-size: 18px; font-weight: 800; color: #ffffff; margin-bottom: 3px; }
-  .code-value { font-family: "JetBrains Mono", monospace; font-size: 21px; font-weight: 800; color: #ffd166; letter-spacing: 0.3px; }
+  .code-brand { font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 18px; font-weight: 800; color: #ffffff; margin-bottom: 3px; }
+  .code-value { font-family: "IBM Plex Mono", monospace; font-size: 21px; font-weight: 800; color: #ffd166; letter-spacing: 0.3px; }
   .code-note { font-size: 15px; font-weight: 600; color: #a9e8d4; margin-top: 3px; line-height: 1.32; }
 
   .mascots-right {
@@ -746,9 +749,9 @@ ${FONTS_LINK}
     flex-direction: column;
     gap: 5px;
   }
-  .cta-main { font-family: "Kanit", sans-serif; font-size: 24px; font-weight: 800; color: #ffffff; }
+  .cta-main { font-family: "LINE Seed Sans TH", "IBM Plex Sans Thai", sans-serif; font-size: 24px; font-weight: 800; color: #ffffff; }
   .cta-main span { color: #6ef7ca; }
-  .cta-url { font-family: "JetBrains Mono", monospace; font-size: 18px; font-weight: 800; color: #ffd166; }
+  .cta-url { font-family: "IBM Plex Mono", monospace; font-size: 18px; font-weight: 800; color: #ffd166; }
   .cta-meta { font-size: 15.5px; font-weight: 500; color: rgba(232, 248, 243, 0.82); }
 </style>
 </head>
@@ -803,8 +806,8 @@ ${FONTS_LINK}
         </div>
         <div class="code-box">
           <div class="code-brand">Vacay สิงคโปร์</div>
-          <div class="code-value">THAF-TIWE</div>
-          <div class="code-note">แบรนด์ไทย จ่าย PromptPay ได้<br>เช็กราคาและจำนวนวันหน้าเว็บ</div>
+          <div class="code-value">12DECAFF + THAF-TIWE</div>
+          <div class="code-note">1–31 ธ.ค. ลด 12% (ขั้นต่ำ ฿199)<br>ใส่โค้ดที่สองลดเพิ่ม 5%</div>
         </div>
       </div>
     </section>
@@ -816,7 +819,7 @@ ${FONTS_LINK}
 
     <section class="plain-cta" data-safe-check="cta">
       <div class="cta-main">ดูตารางเทียบ 5 ค่าย eSIM สิงคโปร์เต็มที่ <span>ลิงก์ในคอมเมนต์</span></div>
-      <div class="cta-url">esim.whytobe.com/blog/esim-singapore/</div>
+      <div class="cta-url">${CANONICAL_DOMAIN}/blog/esim-singapore/</div>
       <div class="cta-meta">เซฟไว้ก่อนบิน · กดฟอล @simpainai · บทความและโค้ดมีลิงก์ affiliate ที่ทีมอาจได้รับค่าคอม · เช็กราคาล่าสุดก่อนจ่าย</div>
     </section>
   </div>
@@ -855,6 +858,10 @@ async function main() {
       await page.setContent(job.html, { waitUntil: 'networkidle' });
       const audit = await page.evaluate(async () => {
         await document.fonts.ready;
+        const thaiFonts = await document.fonts.load('700 24px "LINE Seed Sans TH"', 'ซิมไปไหน');
+        if (!thaiFonts.length || thaiFonts.some((font) => font.status !== 'loaded')) {
+          throw new Error('LINE Seed Sans TH did not load');
+        }
         const checked = [...document.querySelectorAll('[data-safe-check]')].map((el) => {
           const r = el.getBoundingClientRect();
           return {
