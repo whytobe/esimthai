@@ -1,6 +1,6 @@
 # ซิมไปไหน (SimPaiNai) SEO & Content Growth Roadmap (`https://simpainai.isamare.app`)
 
-อัปเดตล่าสุด: **30 พ.ย. 2569 (2026-11-30)** · เจ้าของแผน: `simpainai-seo`
+อัปเดตล่าสุด: **2 ธ.ค. 2569 (2026-12-02)** · เจ้าของแผน: `simpainai-seo`
 โดเมนหลัก (Canonical): **`https://simpainai.isamare.app`** · ชื่อแบรนด์: **`ซิมไปไหน (SimPaiNai)`** *(เลิกใช้ `eSIMไทย`; `esim.whytobe.com` และ `esim.isamare.app` ชี้ 301 ถาวรมาที่ `simpainai.isamare.app` ผ่าน `functions/_middleware.js`; ห้ามแตะโดเมนราก `isamare.app`)*
 เป้าหมาย: สร้างทราฟฟิกออร์แกนิกภาษาไทยแบบ Commercial & Comparison Intent เพื่อเพิ่มคลิกและยอดขาย Affiliate (Airalo + Vacay + พาร์ตเนอร์สำรอง) อย่างยั่งยืน
 
@@ -91,6 +91,8 @@
 ---
 
 ## 4. มาตรฐานคุณภาพบทความและกฎความปลอดภัย (Editorial Checklist)
+
+**รอบ 2 ธ.ค. 2569:** ปรับชื่อและคำอธิบายผลค้นหาของ [หน้ารวมแพ็กญี่ปุ่น](https://simpainai.isamare.app/blog/esim-japan/) ให้ตรงกับการเลือกวันและจำนวน GB และของ [หน้าเทียบ eSIM กับซิมจริง](https://simpainai.isamare.app/blog/esim-japan-vs-sim-card/) ให้ตรงกับการเปรียบเทียบซิมค่ายไทยและ Pocket Wi-Fi เพิ่มลิงก์เชื่อมสองหน้าตรงจุดตัดสินใจ และพาจากตารางแพ็กไปยังคู่มือคำนวณ GB สำหรับทริป 5–7 วัน
 
 ทุกบทความใหม่และบทความที่อัปเดตต้องผ่านเช็กลิสต์นี้ก่อน commit:
 1. **ราคาและข้อมูลต้องตรวจสอบจริง + ระบุวันที่เช็ก** (เช่น `เช็กเมื่อ 27 พ.ย. 2026`) ห้ามเดาราคา โค้ดส่วนลด หรือสเปกเครือข่าย
