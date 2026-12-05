@@ -12,7 +12,7 @@ const PLANS = {
     guide: '/blog/esim-japan/',
     tiers: {
       light: { data: '3 GB', days: '7 วัน', price: '฿280', disc: '~฿238' },
-      standard: { data: '5 GB', days: '7 วัน', price: '฿350', disc: '~฿298' },
+      standard: { data: '5 GB', days: '7 วัน', price: '฿315', disc: '~฿268' },
       heavy: { data: '10 GB', days: '30 วัน', price: '฿629.50', disc: '~฿535' },
     },
   },
@@ -223,9 +223,9 @@ const initialTier = initial.tiers.standard;
       <div class="ticket-result__identity">
         <span class="ticket-result__flag" data-rec-flag set:html={FLAG_SVGS[initialKey]} />
         <div class="ticket-result__titles">
-          <strong class="ticket-result__name" data-rec-name>
+          <h2 id="recommended-plan" class="ticket-result__name" tabindex="-1" data-rec-name>
             {initial.operator} ({initial.label})
-          </strong>
+          </h2>
           <span class="ticket-result__net" data-rec-network>{initial.network}</span>
         </div>
       </div>
